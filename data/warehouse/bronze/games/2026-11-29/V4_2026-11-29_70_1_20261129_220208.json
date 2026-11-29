@@ -1,0 +1,2088 @@
+{
+  "@type": ".Game",
+  "id": "V4_2026-11-29_70_1",
+  "status": "results",
+  "pools": {
+    "V4": {
+      "@type": ".MarkingBetPool",
+      "id": "V4_2026-11-29_70_1",
+      "status": "results",
+      "timestamp": "2026-11-29 18:47:45",
+      "turnover": 15069300,
+      "result": {
+        "@type": ".MarkingBetResult",
+        "payouts": {
+          "4": {
+            "systems": 437,
+            "payout": 25800
+          }
+        }
+      },
+      "betType": "V4",
+      "harry": false,
+      "systemCount": 6124,
+      "potentialPayoutRaceId": "2026-11-29_70_5"
+    }
+  },
+  "races": [
+    {
+      "id": "2026-11-29_70_1",
+      "name": "Gran Premio Palio dei Comuni - F\u00f6rs\u00f6k 1",
+      "date": "2026-11-29",
+      "number": 1,
+      "distance": 1600,
+      "startMethod": "auto",
+      "startTime": "2026-11-29T14:33:41",
+      "scheduledStartTime": "2026-11-29T14:30:00",
+      "terms": [
+        "4 \u00e5riga och \u00e4ldre. De fyra fr\u00e4msta vidare till final."
+      ],
+      "sport": "trot",
+      "track": {
+        "id": 70,
+        "name": "Montegiorgio",
+        "countryCode": "IT",
+        "sportSystemCode": "I"
+      },
+      "result": {},
+      "status": "results",
+      "mediaId": "2757504069438",
+      "pools": {
+        "vinnare": {
+          "@type": ".VinnarePool",
+          "id": "vinnare_2026-11-29_70_1",
+          "status": "results",
+          "timestamp": "2026-11-29 15:02:00",
+          "turnover": 352100,
+          "result": {
+            "@type": ".VinnarePoolRaceResult",
+            "winners": [
+              {
+                "number": 3,
+                "odds": 887
+              }
+            ]
+          },
+          "betType": "vinnare"
+        },
+        "plats": {
+          "@type": ".PlatsPool",
+          "id": "plats_2026-11-29_70_1",
+          "status": "results",
+          "timestamp": "2026-11-29 15:02:00",
+          "turnover": 110800,
+          "result": {
+            "@type": ".PlatsPoolRaceResult",
+            "winners": {
+              "first": [
+                {
+                  "number": 3,
+                  "odds": 190
+                }
+              ],
+              "second": [
+                {
+                  "number": 2,
+                  "odds": 127
+                }
+              ],
+              "third": [
+                {
+                  "number": 1,
+                  "odds": 150
+                }
+              ]
+            }
+          },
+          "betType": "plats"
+        },
+        "tvilling": {
+          "@type": ".TvillingPool",
+          "id": "tvilling_2026-11-29_70_1",
+          "status": "results",
+          "timestamp": "2026-11-29 15:02:00",
+          "turnover": 286600,
+          "result": {
+            "@type": ".TvillingPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  2,
+                  3
+                ],
+                "odds": 435
+              }
+            ]
+          },
+          "betType": "tvilling"
+        },
+        "trio": {
+          "@type": ".TrioPool",
+          "id": "trio_2026-11-29_70_1",
+          "status": "results",
+          "timestamp": "2026-11-29 15:02:00",
+          "turnover": 221400,
+          "result": {
+            "@type": ".TrioPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  3,
+                  2,
+                  1
+                ],
+                "odds": 4610
+              }
+            ]
+          },
+          "betType": "trio"
+        },
+        "V4": {
+          "@type": ".Pool",
+          "result": {
+            "@type": ".MarkingBetRacePoolResult",
+            "systems": "1213",
+            "value": {
+              "amount": 9300
+            },
+            "winners": [
+              3
+            ],
+            "reserveOrder": [
+              2,
+              5,
+              3,
+              1,
+              4,
+              6,
+              7,
+              8
+            ]
+          }
+        }
+      },
+      "starts": [
+        {
+          "id": "2026-11-29_70_1_1",
+          "number": 1,
+          "distance": 1600,
+          "horse": {
+            "name": "FENICIA AS",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "F",
+              "lastName": "Barelli",
+              "shortName": "Bar F",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "G",
+            "lastName": "Gelormini",
+            "shortName": "Gel G",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 3,
+            "finalOdds": 8.35,
+            "startNumber": 1
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 835
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 125,
+              "maxOdds": 225,
+              "odds": 150
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1189
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_1_2",
+          "number": 2,
+          "distance": 1600,
+          "horse": {
+            "name": "WORKING CLASS HERO",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "A",
+              "lastName": "Gocciadoro",
+              "shortName": "Goc A",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "A",
+            "lastName": "Gocciadoro",
+            "shortName": "Goc A",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 2,
+            "finalOdds": 1.45,
+            "startNumber": 2
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 145
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 113,
+              "maxOdds": 154,
+              "odds": 127
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 4566
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_1_3",
+          "number": 3,
+          "distance": 1600,
+          "horse": {
+            "name": "DALI PRAV",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "A",
+              "lastName": "Gocciadoro",
+              "shortName": "Goc A",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "R",
+            "lastName": "Legati",
+            "shortName": "Leg R",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 1,
+            "finalOdds": 8.87,
+            "startNumber": 3
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 887,
+              "finalOdds": 887
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 172,
+              "maxOdds": 353,
+              "odds": 190
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1398
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_1_4",
+          "number": 4,
+          "distance": 1600,
+          "horse": {
+            "name": "EMMA DE VELTRI",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "G",
+              "lastName": "Casillo",
+              "shortName": "Cas G",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "V",
+            "lastName": "Luongo",
+            "shortName": "Luo V",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 8.74,
+            "startNumber": 4
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 874
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 154,
+              "maxOdds": 305
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 800
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_1_5",
+          "number": 5,
+          "distance": 1600,
+          "horse": {
+            "name": "KINKY RAIN",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "R",
+              "lastName": "Ruvolo",
+              "shortName": "Ruv R",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "R",
+            "lastName": "Ruvolo",
+            "shortName": "Ruv R",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 14.97,
+            "startNumber": 5
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1497
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 119,
+              "maxOdds": 189
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1503
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_1_6",
+          "number": 6,
+          "distance": 1600,
+          "horse": {
+            "name": "ORLANDO PALADINO",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "R",
+              "lastName": "Gramuller",
+              "shortName": "Gra R",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "R",
+            "lastName": "Vecchione",
+            "shortName": "Vec R",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 25.32,
+            "startNumber": 6
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 2532
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 265,
+              "maxOdds": 605
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 247
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_1_7",
+          "number": 7,
+          "distance": 1600,
+          "horse": {
+            "name": "BILLY PAN",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "M",
+              "lastName": "Di Nocola",
+              "shortName": "DiN M",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "M",
+            "lastName": "Di Nicola",
+            "shortName": "DiN M",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 53.53,
+            "startNumber": 7
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 5353
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 1202,
+              "maxOdds": 2983
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 201
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_1_8",
+          "number": 8,
+          "distance": 1600,
+          "horse": {
+            "name": "CHARLY\u00b4S MAGIC",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "M",
+              "lastName": "Marini",
+              "shortName": "Mar M",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "L",
+            "lastName": "Vastano",
+            "shortName": "Vas L",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 53.53,
+            "startNumber": 8
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 5353
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 1202,
+              "maxOdds": 2983
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 96
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_70_2",
+      "name": "Gran Premio Palio dei Comuni - F\u00f6rs\u00f6k 2",
+      "date": "2026-11-29",
+      "number": 2,
+      "distance": 1600,
+      "startMethod": "auto",
+      "startTime": "2026-11-29T15:03:37",
+      "scheduledStartTime": "2026-11-29T15:00:00",
+      "terms": [
+        "4 \u00e5riga och \u00e4ldre. De fyra fr\u00e4msta vidare till final."
+      ],
+      "sport": "trot",
+      "track": {
+        "id": 70,
+        "name": "Montegiorgio",
+        "countryCode": "IT",
+        "sportSystemCode": "I"
+      },
+      "result": {
+        "scratchings": [
+          8
+        ]
+      },
+      "status": "results",
+      "mediaId": "2757510213102",
+      "pools": {
+        "vinnare": {
+          "@type": ".VinnarePool",
+          "id": "vinnare_2026-11-29_70_2",
+          "status": "results",
+          "timestamp": "2026-11-29 15:24:38",
+          "turnover": 668800,
+          "result": {
+            "@type": ".VinnarePoolRaceResult",
+            "winners": [
+              {
+                "number": 2,
+                "odds": 184
+              }
+            ]
+          },
+          "betType": "vinnare"
+        },
+        "plats": {
+          "@type": ".PlatsPool",
+          "id": "plats_2026-11-29_70_2",
+          "status": "results",
+          "timestamp": "2026-11-29 15:24:38",
+          "turnover": 71900,
+          "result": {
+            "@type": ".PlatsPoolRaceResult",
+            "winners": {
+              "first": [
+                {
+                  "number": 2,
+                  "odds": 100
+                }
+              ],
+              "second": [
+                {
+                  "number": 3,
+                  "odds": 100
+                }
+              ],
+              "third": [
+                {
+                  "number": 1,
+                  "odds": 100
+                }
+              ]
+            }
+          },
+          "betType": "plats"
+        },
+        "tvilling": {
+          "@type": ".TvillingPool",
+          "id": "tvilling_2026-11-29_70_2",
+          "status": "results",
+          "timestamp": "2026-11-29 15:39:45",
+          "turnover": 290100,
+          "result": {
+            "@type": ".TvillingPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  2,
+                  3
+                ],
+                "odds": 581
+              }
+            ]
+          },
+          "betType": "tvilling"
+        },
+        "trio": {
+          "@type": ".TrioPool",
+          "id": "trio_2026-11-29_70_2",
+          "status": "results",
+          "timestamp": "2026-11-29 15:24:38",
+          "turnover": 400500,
+          "result": {
+            "@type": ".TrioPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  2,
+                  3,
+                  1
+                ],
+                "odds": 1586
+              }
+            ]
+          },
+          "betType": "trio"
+        },
+        "V4": {
+          "@type": ".Pool",
+          "result": {
+            "@type": ".MarkingBetRacePoolResult",
+            "systems": "923,4",
+            "value": {
+              "amount": 12200
+            },
+            "winners": [
+              2
+            ],
+            "reserveOrder": [
+              2,
+              1,
+              3,
+              7,
+              4,
+              5,
+              6,
+              8
+            ]
+          }
+        }
+      },
+      "starts": [
+        {
+          "id": "2026-11-29_70_2_1",
+          "number": 1,
+          "distance": 1600,
+          "horse": {
+            "name": "IGREC DE CELLAND",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "C",
+              "lastName": "Jariel",
+              "shortName": "Jar C",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "A",
+            "lastName": "Di Nardo",
+            "shortName": "DiN A",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 3,
+            "finalOdds": 2.27,
+            "startNumber": 1
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 227
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 100,
+              "maxOdds": 169,
+              "odds": 100
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1876,
+              "potentialPayout": {
+                "value": 25900
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_2_2",
+          "number": 2,
+          "distance": 1600,
+          "horse": {
+            "name": "DANY CAPAR",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "A",
+              "lastName": "Gocciadoro",
+              "shortName": "Goc A",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "A",
+            "lastName": "Gocciadoro",
+            "shortName": "Goc A",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 1,
+            "finalOdds": 1.84,
+            "startNumber": 2
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 184,
+              "finalOdds": 184
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 100,
+              "maxOdds": 140,
+              "odds": 100
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 6048,
+              "potentialPayout": {
+                "value": 12200
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_2_3",
+          "number": 3,
+          "distance": 1600,
+          "horse": {
+            "name": "ERNESTO SPRITZ",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "A",
+              "lastName": "Sarzetto",
+              "shortName": "Sar A",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "A",
+            "lastName": "Farolfi",
+            "shortName": "Far A",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 2,
+            "finalOdds": 7.45,
+            "startNumber": 3
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 745
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 100,
+              "maxOdds": 185,
+              "odds": 100
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1200,
+              "potentialPayout": {
+                "value": 59700
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_2_4",
+          "number": 4,
+          "distance": 1600,
+          "horse": {
+            "name": "ECTOR FRANCIS",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "M",
+              "lastName": "Di Maro",
+              "shortName": "DiM M",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "C",
+            "lastName": "Maione",
+            "shortName": "Mai C",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 47.8,
+            "startNumber": 4
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 4780
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 188,
+              "maxOdds": 494
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 240,
+              "potentialPayout": {
+                "value": 320600
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_2_5",
+          "number": 5,
+          "distance": 1600,
+          "horse": {
+            "name": "DIVA INDAL",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "A",
+              "lastName": "Esposito",
+              "shortName": "Esp A",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "R",
+            "lastName": "Legati",
+            "shortName": "Leg R",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 72.9,
+            "startNumber": 5
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 7290
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 250,
+              "maxOdds": 707
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 190,
+              "potentialPayout": {
+                "value": 418400
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_2_6",
+          "number": 6,
+          "distance": 1600,
+          "horse": {
+            "name": "DAKAR",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "G",
+              "lastName": "Casillo",
+              "shortName": "Cas G",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "V",
+            "lastName": "Luongo",
+            "shortName": "Luo V",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 83.02,
+            "startNumber": 6
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 8302
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 341,
+              "maxOdds": 1011
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 130,
+              "potentialPayout": {
+                "value": 725900
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_2_7",
+          "number": 7,
+          "distance": 1600,
+          "horse": {
+            "name": "DONRODRIGO",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "D",
+              "lastName": "Cuglini",
+              "shortName": "Cug D",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "D",
+            "lastName": "Cuglini",
+            "shortName": "Cug D",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 82.73,
+            "startNumber": 7
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 8273
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 433,
+              "maxOdds": 1315
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 305,
+              "potentialPayout": {
+                "value": 266500
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_2_8",
+          "number": 8,
+          "scratched": true,
+          "distance": 1600,
+          "horse": {
+            "name": "DEMON DI NO",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "L",
+              "lastName": "Becchetti",
+              "shortName": "Bec L",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "L",
+            "lastName": "Becchetti",
+            "shortName": "Bec L",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 0.0,
+            "startNumber": 8
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 0
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 0,
+              "maxOdds": 0
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 11,
+              "potentialPayout": {
+                "payoutOnLessLegs": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_70_3",
+      "name": "Gran Premio Palio dei Comuni - F\u00f6rs\u00f6k 3",
+      "date": "2026-11-29",
+      "number": 3,
+      "distance": 1600,
+      "startMethod": "auto",
+      "startTime": "2026-11-29T15:32:57",
+      "scheduledStartTime": "2026-11-29T15:30:00",
+      "terms": [
+        "4 \u00e5riga och \u00e4ldre. De fyra fr\u00e4msta vidare till final."
+      ],
+      "sport": "trot",
+      "track": {
+        "id": 70,
+        "name": "Montegiorgio",
+        "countryCode": "IT",
+        "sportSystemCode": "I"
+      },
+      "result": {},
+      "status": "results",
+      "mediaId": "2757515845176",
+      "pools": {
+        "vinnare": {
+          "@type": ".VinnarePool",
+          "id": "vinnare_2026-11-29_70_3",
+          "status": "results",
+          "timestamp": "2026-11-29 15:59:00",
+          "turnover": 792700,
+          "result": {
+            "@type": ".VinnarePoolRaceResult",
+            "winners": [
+              {
+                "number": 3,
+                "odds": 180
+              }
+            ]
+          },
+          "betType": "vinnare"
+        },
+        "plats": {
+          "@type": ".PlatsPool",
+          "id": "plats_2026-11-29_70_3",
+          "status": "results",
+          "timestamp": "2026-11-29 15:59:00",
+          "turnover": 93600,
+          "result": {
+            "@type": ".PlatsPoolRaceResult",
+            "winners": {
+              "first": [
+                {
+                  "number": 3,
+                  "odds": 154
+                }
+              ],
+              "second": [
+                {
+                  "number": 1,
+                  "odds": 201
+                }
+              ],
+              "third": [
+                {
+                  "number": 4,
+                  "odds": 350
+                }
+              ]
+            }
+          },
+          "betType": "plats"
+        },
+        "tvilling": {
+          "@type": ".TvillingPool",
+          "id": "tvilling_2026-11-29_70_3",
+          "status": "results",
+          "timestamp": "2026-11-29 15:59:00",
+          "turnover": 477500,
+          "result": {
+            "@type": ".TvillingPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  1,
+                  3
+                ],
+                "odds": 235
+              }
+            ]
+          },
+          "betType": "tvilling"
+        },
+        "trio": {
+          "@type": ".TrioPool",
+          "id": "trio_2026-11-29_70_3",
+          "status": "results",
+          "timestamp": "2026-11-29 15:59:00",
+          "turnover": 325400,
+          "result": {
+            "@type": ".TrioPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  3,
+                  1,
+                  4
+                ],
+                "odds": 5303
+              }
+            ]
+          },
+          "betType": "trio"
+        },
+        "V4": {
+          "@type": ".Pool",
+          "result": {
+            "@type": ".MarkingBetRacePoolResult",
+            "systems": "814,5",
+            "value": {
+              "amount": 13800
+            },
+            "winners": [
+              3
+            ],
+            "reserveOrder": [
+              3,
+              1,
+              5,
+              6,
+              7,
+              2,
+              4,
+              8
+            ]
+          }
+        }
+      },
+      "starts": [
+        {
+          "id": "2026-11-29_70_3_1",
+          "number": 1,
+          "distance": 1600,
+          "horse": {
+            "name": "EDGAR SABA",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "E",
+              "lastName": "Bondo",
+              "shortName": "Bon E",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "F",
+            "lastName": "Facci",
+            "shortName": "Fac F",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 2,
+            "finalOdds": 2.84,
+            "startNumber": 1
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 284
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 127,
+              "maxOdds": 268,
+              "odds": 201
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 3037,
+              "potentialPayout": {
+                "value": 16200
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_3_2",
+          "number": 2,
+          "distance": 1600,
+          "horse": {
+            "name": "FIERRO STAR",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "M",
+              "lastName": "Di Maro",
+              "shortName": "DiM M",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "C",
+            "lastName": "Maione",
+            "shortName": "Mai C",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 93.63,
+            "startNumber": 2
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 9363
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 244,
+              "maxOdds": 656
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 497,
+              "potentialPayout": {
+                "value": 130000
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_3_3",
+          "number": 3,
+          "distance": 1600,
+          "horse": {
+            "name": "DOLCE VIKY",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "A",
+              "lastName": "Gocciadoro",
+              "shortName": "Goc A",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "A",
+            "lastName": "Guzzinati",
+            "shortName": "Guz A",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 1,
+            "finalOdds": 1.8,
+            "startNumber": 3
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 180,
+              "finalOdds": 180
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 114,
+              "maxOdds": 174,
+              "odds": 154
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 3043,
+              "potentialPayout": {
+                "value": 13800
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_3_4",
+          "number": 4,
+          "distance": 1600,
+          "horse": {
+            "name": "EPICO DELL'EST",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "M",
+              "lastName": "Di Nicola ",
+              "shortName": "DiM M",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "M",
+            "lastName": "Di Nicola",
+            "shortName": "DiN M",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 3,
+            "finalOdds": 112.26,
+            "startNumber": 4
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 11226
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 215,
+              "maxOdds": 562,
+              "odds": 350
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 239,
+              "potentialPayout": {
+                "value": 235500
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_3_5",
+          "number": 5,
+          "distance": 1600,
+          "horse": {
+            "name": "DESIDERIO",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "R",
+              "lastName": "Gramuller",
+              "shortName": "Gra R",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "R",
+            "lastName": "Vecchione",
+            "shortName": "Vec R",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 6.53,
+            "startNumber": 5
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 653
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 110,
+              "maxOdds": 143
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1411,
+              "potentialPayout": {
+                "value": 47200
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_3_6",
+          "number": 6,
+          "distance": 1600,
+          "horse": {
+            "name": "GIOVE DEI RUM",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "R",
+              "lastName": "Ruvolo",
+              "shortName": "Ruv R",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "R",
+            "lastName": "Ruvolo",
+            "shortName": "Ruv R",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 76.19,
+            "startNumber": 6
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 7619
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 448,
+              "maxOdds": 1296
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 877,
+              "potentialPayout": {
+                "value": 49600
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_3_7",
+          "number": 7,
+          "distance": 1600,
+          "horse": {
+            "name": "FOLLOWER DEI RUM",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "R",
+              "lastName": "Pezzatini",
+              "shortName": "Pez R",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "R",
+            "lastName": "Pezzatini",
+            "shortName": "Pez R",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 12.68,
+            "startNumber": 7
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1268
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 133,
+              "maxOdds": 287
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 721,
+              "potentialPayout": {
+                "value": 83500
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_3_8",
+          "number": 8,
+          "distance": 1600,
+          "horse": {
+            "name": "FEBO PETT",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "L",
+              "lastName": "Baldi",
+              "shortName": "Bal L",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "L",
+            "lastName": "Baldi",
+            "shortName": "Bal L",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 159.7,
+            "startNumber": 8
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 15970
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 575,
+              "maxOdds": 1695
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 175,
+              "potentialPayout": {
+                "value": 348300
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_70_5",
+      "date": "2026-11-29",
+      "number": 5,
+      "distance": 1660,
+      "startMethod": "auto",
+      "startTime": "2026-11-29T18:15:18",
+      "scheduledStartTime": "2026-11-29T18:05:00",
+      "terms": [
+        "2 \u00e5riga. "
+      ],
+      "sport": "trot",
+      "track": {
+        "id": 70,
+        "name": "Montegiorgio",
+        "countryCode": "IT",
+        "sportSystemCode": "I"
+      },
+      "result": {},
+      "status": "results",
+      "mediaId": "2757610565426",
+      "pools": {
+        "vinnare": {
+          "@type": ".VinnarePool",
+          "id": "vinnare_2026-11-29_70_5",
+          "status": "results",
+          "timestamp": "2026-11-29 18:46:45",
+          "turnover": 2051900,
+          "result": {
+            "@type": ".VinnarePoolRaceResult",
+            "winners": [
+              {
+                "number": 1,
+                "odds": 694
+              }
+            ]
+          },
+          "betType": "vinnare"
+        },
+        "plats": {
+          "@type": ".PlatsPool",
+          "id": "plats_2026-11-29_70_5",
+          "status": "results",
+          "timestamp": "2026-11-29 18:46:45",
+          "turnover": 177000,
+          "result": {
+            "@type": ".PlatsPoolRaceResult",
+            "winners": {
+              "first": [
+                {
+                  "number": 1,
+                  "odds": 387
+                }
+              ],
+              "second": [
+                {
+                  "number": 4,
+                  "odds": 684
+                }
+              ],
+              "third": []
+            }
+          },
+          "betType": "plats"
+        },
+        "tvilling": {
+          "@type": ".TvillingPool",
+          "id": "tvilling_2026-11-29_70_5",
+          "status": "results",
+          "timestamp": "2026-11-29 18:46:45",
+          "turnover": 1236700,
+          "result": {
+            "@type": ".TvillingPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  1,
+                  4
+                ],
+                "odds": 4465
+              }
+            ]
+          },
+          "betType": "tvilling"
+        },
+        "trio": {
+          "@type": ".TrioPool",
+          "id": "trio_2026-11-29_70_5",
+          "status": "results",
+          "timestamp": "2026-11-29 18:46:45",
+          "turnover": 845800,
+          "result": {
+            "@type": ".TrioPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  1,
+                  4,
+                  6
+                ],
+                "odds": 30961
+              }
+            ]
+          },
+          "betType": "trio"
+        },
+        "V4": {
+          "@type": ".Pool",
+          "result": {
+            "@type": ".MarkingBetRacePoolResult",
+            "systems": "437,9",
+            "value": {
+              "amount": 25800
+            },
+            "winners": [
+              1
+            ],
+            "reserveOrder": [
+              5,
+              1,
+              3,
+              6,
+              2,
+              4
+            ]
+          }
+        }
+      },
+      "starts": [
+        {
+          "id": "2026-11-29_70_5_1",
+          "number": 1,
+          "distance": 1660,
+          "horse": {
+            "name": "LOCUSTA FI  ",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "L",
+              "lastName": "Baldi",
+              "shortName": "Bal L",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "L",
+            "lastName": "Baldi",
+            "shortName": "Bal L",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 1,
+            "finalOdds": 6.94,
+            "startNumber": 1
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 694,
+              "finalOdds": 694
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 250,
+              "maxOdds": 387,
+              "odds": 387
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 2091,
+              "potentialPayout": {
+                "value": 25800
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_5_2",
+          "number": 2,
+          "distance": 1660,
+          "horse": {
+            "name": "LEGGIADRA BELLA",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "M",
+              "lastName": "Andreani",
+              "shortName": "And M",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "M",
+            "lastName": "Andreani",
+            "shortName": "And M",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 26.46,
+            "startNumber": 2
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 2646
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 162,
+              "maxOdds": 240
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 840,
+              "potentialPayout": {
+                "value": 63900
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_5_3",
+          "number": 3,
+          "distance": 1660,
+          "horse": {
+            "name": "LOLITA MAIL",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "M",
+              "lastName": "Di Nicola",
+              "shortName": "DiN M",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "M",
+            "lastName": "Di Nicola",
+            "shortName": "DiN M",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 8.31,
+            "startNumber": 3
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 831
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 230,
+              "maxOdds": 353
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1484,
+              "potentialPayout": {
+                "value": 36400
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_5_4",
+          "number": 4,
+          "distance": 1660,
+          "horse": {
+            "name": "LEONESSA INDAL ",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "A",
+              "lastName": "Esposito",
+              "shortName": "Esp A",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "R",
+            "lastName": "Legati",
+            "shortName": "Leg R",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 2,
+            "finalOdds": 31.17,
+            "startNumber": 4
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 3117
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 456,
+              "maxOdds": 693,
+              "odds": 684
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 711,
+              "potentialPayout": {
+                "value": 74900
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_5_5",
+          "number": 5,
+          "distance": 1660,
+          "horse": {
+            "name": "LION TRUPPO ",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "A",
+              "lastName": "Gocciadoro",
+              "shortName": "Goc A",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "A",
+            "lastName": "Gocciadoro",
+            "shortName": "Goc A",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "finalOdds": 1.35,
+            "startNumber": 5
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 135
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 134,
+              "maxOdds": 154
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 3761,
+              "potentialPayout": {
+                "value": 14900
+              }
+            }
+          }
+        },
+        {
+          "id": "2026-11-29_70_5_6",
+          "number": 6,
+          "distance": 1660,
+          "horse": {
+            "name": "LAMBERT TRIO",
+            "age": 0,
+            "sex": null,
+            "trainer": {
+              "firstName": "G",
+              "lastName": "De Filippis",
+              "shortName": "DeF G",
+              "license": "Ok\u00e4nd"
+            },
+            "statistics": {
+              "years": {},
+              "lastFiveStarts": {}
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "G",
+            "lastName": "De Filippis",
+            "shortName": "DeF G",
+            "license": "Ok\u00e4nd"
+          },
+          "result": {
+            "place": 3,
+            "finalOdds": 9.6,
+            "startNumber": 6
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 960
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 270,
+              "maxOdds": 421
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1112,
+              "potentialPayout": {
+                "value": 70900
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "version": 1795974476249,
+  "newBettingSystem": true,
+  "type": "V4"
+}
