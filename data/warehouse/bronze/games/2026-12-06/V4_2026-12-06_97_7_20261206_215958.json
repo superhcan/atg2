@@ -1,0 +1,4454 @@
+{
+  "@type": ".Game",
+  "id": "V4_2026-12-06_97_7",
+  "status": "ongoing",
+  "pools": {
+    "V4": {
+      "@type": ".MarkingBetPool",
+      "id": "V4_2026-12-06_97_7",
+      "status": "ongoing",
+      "timestamp": "2026-12-06 22:58:25",
+      "turnover": 53014100,
+      "betType": "V4",
+      "harry": false,
+      "systemCount": 7357,
+      "potentialPayoutRaceId": "2026-12-06_97_10"
+    }
+  },
+  "races": [
+    {
+      "id": "2026-12-06_97_7",
+      "date": "2026-12-06",
+      "number": 7,
+      "distance": 1609,
+      "startTime": "2026-12-06T21:21:32",
+      "scheduledStartTime": "2026-12-06T21:18:00",
+      "prize": "15000 (Pris i USD)",
+      "terms": [
+        "3-\u00e5riga och \u00e4ldre."
+      ],
+      "sport": "gallop",
+      "track": {
+        "id": 97,
+        "name": "Gulfstream Park",
+        "surface": "turf",
+        "countryCode": "US",
+        "sportSystemCode": "UG"
+      },
+      "result": {
+        "scratchings": [
+          7,
+          9
+        ]
+      },
+      "status": "results",
+      "mediaId": "2764323909046",
+      "pools": {
+        "vinnare": {
+          "@type": ".VinnarePool",
+          "id": "vinnare_2026-12-06_97_7",
+          "status": "results",
+          "timestamp": "2026-12-06 21:42:30",
+          "turnover": 1380300,
+          "result": {
+            "@type": ".VinnarePoolRaceResult",
+            "winners": [
+              {
+                "number": 2,
+                "odds": 710
+              }
+            ]
+          },
+          "betType": "vinnare"
+        },
+        "plats": {
+          "@type": ".PlatsPool",
+          "id": "plats_2026-12-06_97_7",
+          "status": "results",
+          "timestamp": "2026-12-06 21:42:30",
+          "turnover": 344300,
+          "result": {
+            "@type": ".PlatsPoolRaceResult",
+            "winners": {
+              "first": [
+                {
+                  "number": 2,
+                  "odds": 270
+                }
+              ],
+              "second": [
+                {
+                  "number": 8,
+                  "odds": 212
+                }
+              ],
+              "third": [
+                {
+                  "number": 6,
+                  "odds": 532
+                }
+              ]
+            }
+          },
+          "betType": "plats"
+        },
+        "komb": {
+          "@type": ".KombPool",
+          "id": "komb_2026-12-06_97_7",
+          "status": "results",
+          "timestamp": "2026-12-06 21:42:30",
+          "turnover": 2234800,
+          "result": {
+            "@type": ".KombPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  2,
+                  8
+                ],
+                "odds": 3318
+              }
+            ]
+          },
+          "betType": "komb"
+        },
+        "V4": {
+          "@type": ".Pool",
+          "result": {
+            "@type": ".MarkingBetRacePoolResult",
+            "systems": "1901",
+            "value": {
+              "amount": 20900
+            },
+            "winners": [
+              2
+            ],
+            "reserveOrder": [
+              4,
+              5,
+              8,
+              1,
+              2,
+              3,
+              6,
+              7,
+              9
+            ]
+          }
+        }
+      },
+      "starts": [
+        {
+          "id": "2026-12-06_97_7_1",
+          "number": 1,
+          "postPosition": 1,
+          "distance": 1609,
+          "weight": 55000,
+          "horse": {
+            "name": "Hemlo Gold",
+            "age": 6,
+            "sex": "stallion",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Nicholas",
+              "lastName": "Tomlinson",
+              "shortName": "Ni Tom",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 1999902,
+            "color": "fux",
+            "owner": {
+              "name": "Russell Tanz"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 13,
+                  "earnings": 31388600,
+                  "placement": {
+                    "3": 0,
+                    "2": 6,
+                    "1": 1
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 11,
+                  "earnings": 67759900,
+                  "placement": {
+                    "3": 1,
+                    "2": 4,
+                    "1": 4
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 50,
+                "earnings": 199990200,
+                "placement": {
+                  "3": 5,
+                  "2": 15,
+                  "1": 9
+                },
+                "records": [],
+                "winPercentage": 1800,
+                "placePercentage": 5800,
+                "earningsPerStart": 3999804,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 536
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Not Bourbon"
+              },
+              "mother": {
+                "name": "Charge the Net"
+              },
+              "grandfather": {
+                "name": "Will Take Charge"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Marcos",
+            "lastName": "Meneses",
+            "shortName": "Ma Men",
+            "license": "Ok\u00e4nd",
+            "silks": "r\u00f6d"
+          },
+          "result": {
+            "finalOdds": 4.93,
+            "startNumber": 1
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 493
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 125,
+              "maxOdds": 180
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1170,
+              "trend": 0.007499428971362285
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_7_2",
+          "number": 2,
+          "postPosition": 2,
+          "distance": 1609,
+          "weight": 55000,
+          "horse": {
+            "name": "Brigade Commander",
+            "age": 6,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Nolan",
+              "lastName": "Ramsey",
+              "shortName": "No Ram",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 2863853,
+            "color": "brun",
+            "owner": {
+              "name": "In Front Racing Stables LLC (Howard"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 11,
+                  "earnings": 71401500,
+                  "placement": {
+                    "3": 2,
+                    "2": 4,
+                    "1": 1
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 13,
+                  "earnings": 40855200,
+                  "placement": {
+                    "3": 3,
+                    "2": 4,
+                    "1": 2
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 43,
+                "earnings": 286385300,
+                "placement": {
+                  "3": 11,
+                  "2": 13,
+                  "1": 4
+                },
+                "records": [],
+                "winPercentage": 930,
+                "placePercentage": 6511,
+                "earningsPerStart": 6660123,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 908
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Hard Spun"
+              },
+              "mother": {
+                "name": "Inspeight of Us"
+              },
+              "grandfather": {
+                "name": "Speightstown"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Miguel",
+            "lastName": "Vasquez",
+            "shortName": "Mi Vas",
+            "license": "Ok\u00e4nd",
+            "silks": "svart"
+          },
+          "result": {
+            "place": 1,
+            "finalOdds": 7.1,
+            "startNumber": 2
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 710,
+              "finalOdds": 710
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 170,
+              "maxOdds": 304,
+              "odds": 270
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1144,
+              "trend": -0.00038329050938132325
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_7_3",
+          "number": 3,
+          "postPosition": 3,
+          "distance": 1609,
+          "weight": 56000,
+          "horse": {
+            "name": "Malcolm X (PER)",
+            "age": 5,
+            "sex": "stallion",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Dante",
+              "lastName": "Zanelli",
+              "shortName": "Da Zan",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 860096,
+            "color": "ok\u00e4nd",
+            "owner": {
+              "name": "El Herraje LLC"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 5,
+                  "earnings": 5382000,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 13,
+                  "earnings": 61417500,
+                  "placement": {
+                    "3": 4,
+                    "2": 1,
+                    "1": 3
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 34,
+                "earnings": 86009600,
+                "placement": {
+                  "3": 8,
+                  "2": 5,
+                  "1": 5
+                },
+                "records": [],
+                "winPercentage": 1470,
+                "placePercentage": 5294,
+                "earningsPerStart": 2529694,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1020
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Buenos Dias (IRE)"
+              },
+              "mother": {
+                "name": "Reina Del Nilo (PER)"
+              },
+              "grandfather": {
+                "name": "Privately Held"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Edwin",
+            "lastName": "Gonzalez",
+            "shortName": "Ed Gon",
+            "license": "Ok\u00e4nd",
+            "silks": "r\u00f6d"
+          },
+          "result": {
+            "finalOdds": 8.76,
+            "startNumber": 3
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 876
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 283,
+              "maxOdds": 525
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 578,
+              "trend": -0.004780565659664629
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_7_4",
+          "number": 4,
+          "postPosition": 4,
+          "distance": 1609,
+          "weight": 55000,
+          "horse": {
+            "name": "Jayhawk",
+            "age": 5,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Beau",
+              "lastName": "Chapman",
+              "shortName": "Be Cha",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 2449663,
+            "color": "ok\u00e4nd",
+            "owner": {
+              "name": "Paul Braus and Beau J. Chapman"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 11,
+                  "earnings": 87501200,
+                  "placement": {
+                    "3": 3,
+                    "2": 2,
+                    "1": 2
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 12,
+                  "earnings": 76862500,
+                  "placement": {
+                    "3": 3,
+                    "2": 0,
+                    "1": 5
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 31,
+                "earnings": 244966300,
+                "placement": {
+                  "3": 8,
+                  "2": 4,
+                  "1": 11
+                },
+                "records": [],
+                "winPercentage": 3548,
+                "placePercentage": 7419,
+                "earningsPerStart": 7902138,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 808
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Cross Traffic"
+              },
+              "mother": {
+                "name": "Room for Aptitude"
+              },
+              "grandfather": {
+                "name": "Aptitude"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Leonel",
+            "lastName": "Reyes",
+            "shortName": "Le Rey",
+            "license": "Ok\u00e4nd",
+            "silks": "gul"
+          },
+          "result": {
+            "finalOdds": 3.67,
+            "startNumber": 4
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 367
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 119,
+              "maxOdds": 151
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 2958,
+              "trend": 0.006730808413947853
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_7_5",
+          "number": 5,
+          "postPosition": 5,
+          "distance": 1609,
+          "weight": 56000,
+          "horse": {
+            "name": "Hands of Time",
+            "age": 4,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Heather",
+              "lastName": "Smullen",
+              "shortName": "He Smu",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 1366594,
+            "color": "ok\u00e4nd",
+            "owner": {
+              "name": "Sea Warrior Stables, LLC (Daniel K."
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 6,
+                  "earnings": 5131200,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 10,
+                  "earnings": 58807800,
+                  "placement": {
+                    "3": 2,
+                    "2": 2,
+                    "1": 5
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 21,
+                "earnings": 136659400,
+                "placement": {
+                  "3": 5,
+                  "2": 2,
+                  "1": 6
+                },
+                "records": [],
+                "winPercentage": 2857,
+                "placePercentage": 6190,
+                "earningsPerStart": 6507590,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 944
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Liam's Map"
+              },
+              "mother": {
+                "name": "Rolexa"
+              },
+              "grandfather": {
+                "name": "Bernardini"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Diego",
+            "lastName": "Herrera",
+            "shortName": "Di Her",
+            "license": "Ok\u00e4nd",
+            "silks": "turkos"
+          },
+          "result": {
+            "finalOdds": 5.19,
+            "startNumber": 5
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 519
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 157,
+              "maxOdds": 273
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 2027,
+              "trend": -0.007910579657344458
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_7_6",
+          "number": 6,
+          "postPosition": 6,
+          "distance": 1609,
+          "weight": 55000,
+          "horse": {
+            "name": "Ortus",
+            "age": 7,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Lisa",
+              "lastName": "Lewis",
+              "shortName": "Li Lew",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 1486420,
+            "color": "brun",
+            "owner": {
+              "name": "Susan T. Harris"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 10,
+                  "earnings": 52334400,
+                  "placement": {
+                    "3": 5,
+                    "2": 0,
+                    "1": 3
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 4,
+                  "earnings": 13101700,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 1
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 21,
+                "earnings": 148642000,
+                "placement": {
+                  "3": 6,
+                  "2": 2,
+                  "1": 5
+                },
+                "records": [],
+                "winPercentage": 2380,
+                "placePercentage": 6190,
+                "earningsPerStart": 7078190,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 2364
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Dominus"
+              },
+              "mother": {
+                "name": "Celtic Sunrise"
+              },
+              "grandfather": {
+                "name": "Freud"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Samy",
+            "lastName": "Camacho",
+            "shortName": "Sa Cam",
+            "license": "Ok\u00e4nd",
+            "silks": "bl\u00e5"
+          },
+          "result": {
+            "place": 3,
+            "finalOdds": 16.06,
+            "startNumber": 6
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1606
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 331,
+              "maxOdds": 620,
+              "odds": 532
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 335,
+              "trend": -0.005990044294027979
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_7_7",
+          "number": 7,
+          "scratched": true,
+          "postPosition": 7,
+          "distance": 1609,
+          "weight": 54000,
+          "horse": {
+            "name": "Distinct",
+            "age": 3,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Nolan",
+              "lastName": "Ramsey",
+              "shortName": "No Ram",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 651603,
+            "color": "brun",
+            "owner": {
+              "name": "Daugherty Racing LLC and Kelly Rams"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 2,
+                  "earnings": 10513300,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 1
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 11,
+                  "earnings": 54647000,
+                  "placement": {
+                    "3": 1,
+                    "2": 2,
+                    "1": 4
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 13,
+                "earnings": 65160300,
+                "placement": {
+                  "3": 1,
+                  "2": 2,
+                  "1": 5
+                },
+                "records": [],
+                "winPercentage": 3846,
+                "placePercentage": 6153,
+                "earningsPerStart": 5012330,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 792
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "War Front"
+              },
+              "mother": {
+                "name": "Rock My Love (GER)"
+              },
+              "grandfather": {
+                "name": "Holy Roman Emperor (IRE)"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Paco",
+            "lastName": "Lopez",
+            "shortName": "Pa Lop",
+            "license": "Ok\u00e4nd",
+            "silks": "gr\u00f6n"
+          },
+          "result": {
+            "finalOdds": 0.0,
+            "startNumber": 7
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 0
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 0,
+              "maxOdds": 0
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 22,
+              "trend": -0.0010395057668523438
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_7_8",
+          "number": 8,
+          "postPosition": 8,
+          "distance": 1609,
+          "weight": 55000,
+          "horse": {
+            "name": "Quizler",
+            "age": 4,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Beau",
+              "lastName": "Chapman",
+              "shortName": "Be Cha",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 1797576,
+            "color": "ok\u00e4nd",
+            "owner": {
+              "name": "Skymac Stables LLC (Marcus Moran)"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 12,
+                  "earnings": 80196600,
+                  "placement": {
+                    "3": 4,
+                    "2": 1,
+                    "1": 2
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 12,
+                  "earnings": 86484200,
+                  "placement": {
+                    "3": 1,
+                    "2": 1,
+                    "1": 3
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 28,
+                "earnings": 179757600,
+                "placement": {
+                  "3": 5,
+                  "2": 4,
+                  "1": 5
+                },
+                "records": [],
+                "winPercentage": 1785,
+                "placePercentage": 5000,
+                "earningsPerStart": 6419914,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 685
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Curlin's Honor"
+              },
+              "mother": {
+                "name": "Imperial Code"
+              },
+              "grandfather": {
+                "name": "Imperialism"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Tyler",
+            "lastName": "Gaffalione",
+            "shortName": "Ty Gaf",
+            "license": "Ok\u00e4nd",
+            "silks": "ljus bl\u00e5"
+          },
+          "result": {
+            "place": 2,
+            "finalOdds": 5.2,
+            "startNumber": 8
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 520
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 135,
+              "maxOdds": 224,
+              "odds": 212
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1759,
+              "trend": 0.006144140628745104
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_7_9",
+          "number": 9,
+          "scratched": true,
+          "postPosition": 9,
+          "distance": 1609,
+          "weight": 54000,
+          "horse": {
+            "name": "Megacles",
+            "age": 3,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Jose",
+              "lastName": "Castro",
+              "shortName": "Jo Cas",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 735701,
+            "color": "ok\u00e4nd",
+            "owner": {
+              "name": "JC Racing Stable (Jose M. Castro)"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 1,
+                  "earnings": 5108000,
+                  "placement": {
+                    "3": 1,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 11,
+                  "earnings": 68462000,
+                  "placement": {
+                    "3": 1,
+                    "2": 2,
+                    "1": 3
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 12,
+                "earnings": 73570100,
+                "placement": {
+                  "3": 2,
+                  "2": 2,
+                  "1": 3
+                },
+                "records": [],
+                "winPercentage": 2500,
+                "placePercentage": 5833,
+                "earningsPerStart": 6130841,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 3476
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Seeking the Soul"
+              },
+              "mother": {
+                "name": "Raki"
+              },
+              "grandfather": {
+                "name": "Two Step Salsa"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Cipriano",
+            "lastName": "Gil",
+            "shortName": "Ci Gil",
+            "license": "Ok\u00e4nd",
+            "silks": "turkos"
+          },
+          "result": {
+            "finalOdds": 0.0,
+            "startNumber": 9
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 0
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 0,
+              "maxOdds": 0
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 6,
+              "trend": -0.0002803921267844645
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06_97_8",
+      "date": "2026-12-06",
+      "number": 8,
+      "distance": 1207,
+      "startTime": "2026-12-06T21:54:51",
+      "scheduledStartTime": "2026-12-06T21:49:00",
+      "prize": "28500 (Pris i USD)",
+      "terms": [
+        "2-\u00e5riga ston."
+      ],
+      "sport": "gallop",
+      "track": {
+        "id": 97,
+        "name": "Gulfstream Park",
+        "surface": "dirt",
+        "countryCode": "US",
+        "sportSystemCode": "UG"
+      },
+      "result": {},
+      "status": "results",
+      "mediaId": "2764327493265",
+      "pools": {
+        "vinnare": {
+          "@type": ".VinnarePool",
+          "id": "vinnare_2026-12-06_97_8",
+          "status": "results",
+          "timestamp": "2026-12-06 22:15:45",
+          "turnover": 1815200,
+          "result": {
+            "@type": ".VinnarePoolRaceResult",
+            "winners": [
+              {
+                "number": 11,
+                "odds": 975
+              }
+            ]
+          },
+          "betType": "vinnare"
+        },
+        "plats": {
+          "@type": ".PlatsPool",
+          "id": "plats_2026-12-06_97_8",
+          "status": "results",
+          "timestamp": "2026-12-06 22:15:45",
+          "turnover": 494800,
+          "result": {
+            "@type": ".PlatsPoolRaceResult",
+            "winners": {
+              "first": [
+                {
+                  "number": 11,
+                  "odds": 238
+                }
+              ],
+              "second": [
+                {
+                  "number": 3,
+                  "odds": 188
+                }
+              ],
+              "third": [
+                {
+                  "number": 5,
+                  "odds": 169
+                }
+              ]
+            }
+          },
+          "betType": "plats"
+        },
+        "komb": {
+          "@type": ".KombPool",
+          "id": "komb_2026-12-06_97_8",
+          "status": "results",
+          "timestamp": "2026-12-06 22:15:45",
+          "turnover": 3283600,
+          "result": {
+            "@type": ".KombPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  11,
+                  3
+                ],
+                "odds": 7892
+              }
+            ]
+          },
+          "betType": "komb"
+        },
+        "V4": {
+          "@type": ".Pool",
+          "result": {
+            "@type": ".MarkingBetRacePoolResult",
+            "systems": "339,0",
+            "value": {
+              "amount": 117200
+            },
+            "winners": [
+              11
+            ],
+            "reserveOrder": [
+              5,
+              9,
+              1,
+              3,
+              10,
+              11,
+              8,
+              6,
+              4,
+              2,
+              7
+            ]
+          }
+        }
+      },
+      "starts": [
+        {
+          "id": "2026-12-06_97_8_1",
+          "number": 1,
+          "postPosition": 1,
+          "distance": 1207,
+          "weight": 54000,
+          "horse": {
+            "name": "Aviatrix",
+            "age": 2,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Anthony",
+              "lastName": "Margotta, Jr.",
+              "shortName": "An Mar",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 0,
+            "color": "brun",
+            "owner": {
+              "name": "Down Neck Stables and Jeffrey Lutsk"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 0,
+                "earnings": 0,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 0
+                },
+                "records": [],
+                "startPoints": 0
+              },
+              "lastFiveStarts": {}
+            },
+            "pedigree": {
+              "father": {
+                "name": "Flightline"
+              },
+              "mother": {
+                "name": "Call On Mischief"
+              },
+              "grandfather": {
+                "name": "Into Mischief"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Nik",
+            "lastName": "Juarez",
+            "shortName": "Ni Jua",
+            "license": "Ok\u00e4nd",
+            "silks": "r\u00f6d"
+          },
+          "result": {
+            "finalOdds": 9.42,
+            "startNumber": 1
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 942
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 277,
+              "maxOdds": 395
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1540,
+              "potentialPayout": {
+                "value": 66100
+              },
+              "trend": -0.02310615408585681
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_8_2",
+          "number": 2,
+          "postPosition": 2,
+          "distance": 1207,
+          "weight": 54000,
+          "horse": {
+            "name": "Thegovernor'swife",
+            "age": 2,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Huber",
+              "lastName": "Dominguez",
+              "shortName": "Hu Dom",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 13559,
+            "color": "brun",
+            "owner": {
+              "name": "Aureliano Noguez"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 2,
+                  "earnings": 1355900,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 2,
+                "earnings": 1355900,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 0
+                },
+                "records": [],
+                "winPercentage": 0,
+                "placePercentage": 0,
+                "earningsPerStart": 677950,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 8220
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Vino Rosso"
+              },
+              "mother": {
+                "name": "Fashion Island"
+              },
+              "grandfather": {
+                "name": "Medaglia d'Oro"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Marcos",
+            "lastName": "Meneses",
+            "shortName": "Ma Men",
+            "license": "Ok\u00e4nd",
+            "silks": "r\u00f6d"
+          },
+          "result": {
+            "finalOdds": 17.47,
+            "startNumber": 2
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1747
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 517,
+              "maxOdds": 767
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 261,
+              "potentialPayout": {
+                "value": 272400
+              },
+              "trend": -0.000779764443901116
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_8_3",
+          "number": 3,
+          "postPosition": 3,
+          "distance": 1207,
+          "weight": 54000,
+          "horse": {
+            "name": "Champagne Dream",
+            "age": 2,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Todd",
+              "lastName": "Pletcher",
+              "shortName": "To Ple",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 33434,
+            "color": "brun",
+            "owner": {
+              "name": "Repole Stable (Mike Repole)"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 2,
+                  "earnings": 3343400,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 2,
+                "earnings": 3343400,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 0
+                },
+                "records": [],
+                "winPercentage": 0,
+                "placePercentage": 0,
+                "earningsPerStart": 1671700,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 962
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Life Is Good"
+              },
+              "mother": {
+                "name": "Dreaming of Drew"
+              },
+              "grandfather": {
+                "name": "Speightster"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Samy",
+            "lastName": "Camacho",
+            "shortName": "Sa Cam",
+            "license": "Ok\u00e4nd",
+            "silks": "bl\u00e5"
+          },
+          "result": {
+            "place": 2,
+            "finalOdds": 4.94,
+            "startNumber": 3
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 494
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 175,
+              "maxOdds": 236,
+              "odds": 188
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1436,
+              "potentialPayout": {
+                "value": 45800
+              },
+              "trend": 0.014936391271935828
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_8_4",
+          "number": 4,
+          "postPosition": 4,
+          "distance": 1207,
+          "weight": 54000,
+          "horse": {
+            "name": "Pretty Cool",
+            "age": 2,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Mark",
+              "lastName": "Casse",
+              "shortName": "Ma Cas",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 0,
+            "color": "brun",
+            "owner": {
+              "name": "Gary Barber"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 0,
+                "earnings": 0,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 0
+                },
+                "records": [],
+                "startPoints": 0
+              },
+              "lastFiveStarts": {}
+            },
+            "pedigree": {
+              "father": {
+                "name": "Cairo Prince"
+              },
+              "mother": {
+                "name": "Canopy Lane"
+              },
+              "grandfather": {
+                "name": "Forestry"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Sonny",
+            "lastName": "Leon",
+            "shortName": "So Leo",
+            "license": "Ok\u00e4nd",
+            "silks": " rosa"
+          },
+          "result": {
+            "finalOdds": 18.33,
+            "startNumber": 4
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1833
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 428,
+              "maxOdds": 632
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 303,
+              "potentialPayout": {
+                "value": 197600
+              },
+              "trend": 0.0020782520860150103
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_8_5",
+          "number": 5,
+          "postPosition": 5,
+          "distance": 1207,
+          "weight": 54000,
+          "horse": {
+            "name": "Country Girl",
+            "age": 2,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Brian",
+              "lastName": "Lynch",
+              "shortName": "Br Lyn",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 0,
+            "color": "fux",
+            "owner": {
+              "name": "William K. Werner"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 0,
+                "earnings": 0,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 0
+                },
+                "records": [],
+                "startPoints": 0
+              },
+              "lastFiveStarts": {}
+            },
+            "pedigree": {
+              "father": {
+                "name": "Nashville"
+              },
+              "mother": {
+                "name": "Kencho"
+              },
+              "grandfather": {
+                "name": "Fusaichi Pegasus"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Mario",
+            "lastName": "Gutierrez",
+            "shortName": "Ma Gut",
+            "license": "Ok\u00e4nd",
+            "silks": "gr\u00f6n"
+          },
+          "result": {
+            "place": 3,
+            "finalOdds": 4.88,
+            "startNumber": 5
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 488
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 159,
+              "maxOdds": 199,
+              "odds": 169
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1631,
+              "potentialPayout": {
+                "value": 49300
+              },
+              "trend": -0.0026564711889027204
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_8_6",
+          "number": 6,
+          "postPosition": 6,
+          "distance": 1207,
+          "weight": 54000,
+          "horse": {
+            "name": "No Mo Tears",
+            "age": 2,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Brian",
+              "lastName": "Lynch",
+              "shortName": "Br Lyn",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 0,
+            "color": "brun",
+            "owner": {
+              "name": "Flying Dutchmen Breeding and Racing"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 0,
+                "earnings": 0,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 0
+                },
+                "records": [],
+                "startPoints": 0
+              },
+              "lastFiveStarts": {}
+            },
+            "pedigree": {
+              "father": {
+                "name": "Uncle Mo"
+              },
+              "mother": {
+                "name": "Rigoletta"
+              },
+              "grandfather": {
+                "name": "Concerto"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Diego",
+            "lastName": "Herrera",
+            "shortName": "Di Her",
+            "license": "Ok\u00e4nd",
+            "silks": "vit"
+          },
+          "result": {
+            "finalOdds": 16.97,
+            "startNumber": 6
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1697
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 509,
+              "maxOdds": 755
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 465,
+              "potentialPayout": {
+                "value": 143300
+              },
+              "trend": 0.0026422533516466395
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_8_7",
+          "number": 7,
+          "postPosition": 7,
+          "distance": 1207,
+          "weight": 54000,
+          "horse": {
+            "name": "Starship Sephora",
+            "age": 2,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Jose",
+              "lastName": "D'Angelo",
+              "shortName": "Jo D'A",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 0,
+            "color": "fux",
+            "owner": {
+              "name": "Starship Stables (Laurence Leavy)"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 0,
+                "earnings": 0,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 0
+                },
+                "records": [],
+                "startPoints": 0
+              },
+              "lastFiveStarts": {}
+            },
+            "pedigree": {
+              "father": {
+                "name": "Epicenter"
+              },
+              "mother": {
+                "name": "Remit"
+              },
+              "grandfather": {
+                "name": "Tapit"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Leonel",
+            "lastName": "Reyes",
+            "shortName": "Le Rey",
+            "license": "Ok\u00e4nd",
+            "silks": "orange"
+          },
+          "result": {
+            "finalOdds": 17.21,
+            "startNumber": 7
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1721
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 475,
+              "maxOdds": 706
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 227,
+              "potentialPayout": {
+                "value": 268400
+              },
+              "trend": 0.002528736549667652
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_8_8",
+          "number": 8,
+          "postPosition": 8,
+          "distance": 1207,
+          "weight": 54000,
+          "horse": {
+            "name": "Rock Them All",
+            "age": 2,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Victor",
+              "lastName": "Barboza, Jr.",
+              "shortName": "Vi Bar",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 0,
+            "color": "brun",
+            "owner": {
+              "name": "Elena Racing, Inc. (Jaime Perez)"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 0,
+                "earnings": 0,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 0
+                },
+                "records": [],
+                "startPoints": 0
+              },
+              "lastFiveStarts": {}
+            },
+            "pedigree": {
+              "father": {
+                "name": "Rock Your World"
+              },
+              "mother": {
+                "name": "Ithaca Falls"
+              },
+              "grandfather": {
+                "name": "Bernardini"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Junior",
+            "lastName": "Alvarado",
+            "shortName": "Ju Alv",
+            "license": "Ok\u00e4nd",
+            "silks": "orange"
+          },
+          "result": {
+            "finalOdds": 13.66,
+            "startNumber": 8
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1366
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 337,
+              "maxOdds": 489
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 571,
+              "potentialPayout": {
+                "value": 114000
+              },
+              "trend": 0.0024174212276147425
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_8_9",
+          "number": 9,
+          "postPosition": 9,
+          "distance": 1207,
+          "weight": 54000,
+          "horse": {
+            "name": "Lady Cross",
+            "age": 2,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Pedro",
+              "lastName": "Garcia",
+              "shortName": "Pe Gar",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 138985,
+            "color": "brun",
+            "owner": {
+              "name": "San Francisco Group Stable, LLC"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 2,
+                  "earnings": 13898500,
+                  "placement": {
+                    "3": 0,
+                    "2": 2,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 2,
+                "earnings": 13898500,
+                "placement": {
+                  "3": 0,
+                  "2": 2,
+                  "1": 0
+                },
+                "records": [],
+                "winPercentage": 0,
+                "placePercentage": 10000,
+                "earningsPerStart": 6949250,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 670
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Hard Spun"
+              },
+              "mother": {
+                "name": "Noncommital"
+              },
+              "grandfather": {
+                "name": "Speightstown"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Edgar",
+            "lastName": "Perez",
+            "shortName": "Ed Per",
+            "license": "Ok\u00e4nd",
+            "silks": "bl\u00e5 och r\u00f6d v"
+          },
+          "result": {
+            "finalOdds": 6.98,
+            "startNumber": 9
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 698
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 172,
+              "maxOdds": 229
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1554,
+              "potentialPayout": {
+                "value": 51100
+              },
+              "trend": 0.006725082206130162
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_8_10",
+          "number": 10,
+          "postPosition": 10,
+          "distance": 1207,
+          "weight": 54000,
+          "horse": {
+            "name": "Foxtress",
+            "age": 2,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Saffie",
+              "lastName": "Joseph, Jr.",
+              "shortName": "Sa Jos",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 0,
+            "color": "brun",
+            "owner": {
+              "name": "C2 Racing Stable, LLC, BAG Racing S"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 0,
+                "earnings": 0,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 0
+                },
+                "records": [],
+                "startPoints": 0
+              },
+              "lastFiveStarts": {}
+            },
+            "pedigree": {
+              "father": {
+                "name": "Tacitus"
+              },
+              "mother": {
+                "name": "Charlatana"
+              },
+              "grandfather": {
+                "name": "Harlan's Holiday"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Paco",
+            "lastName": "Lopez",
+            "shortName": "Pa Lop",
+            "license": "Ok\u00e4nd",
+            "silks": "orange"
+          },
+          "result": {
+            "finalOdds": 8.63,
+            "startNumber": 10
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 863
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 237,
+              "maxOdds": 334
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1340,
+              "potentialPayout": {
+                "value": 63800
+              },
+              "trend": -0.006048133169376496
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_8_11",
+          "number": 11,
+          "postPosition": 11,
+          "distance": 1207,
+          "weight": 54000,
+          "horse": {
+            "name": "Troubleshoot",
+            "age": 2,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Saffie",
+              "lastName": "Joseph, Jr.",
+              "shortName": "Sa Jos",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 0,
+            "color": "fux",
+            "owner": {
+              "name": "Summer Wind Farm"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 0,
+                "earnings": 0,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 0
+                },
+                "records": [],
+                "startPoints": 0
+              },
+              "lastFiveStarts": {}
+            },
+            "pedigree": {
+              "father": {
+                "name": "Gun Runner"
+              },
+              "mother": {
+                "name": "Lasting Tribute"
+              },
+              "grandfather": {
+                "name": "Tapit"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Tyler",
+            "lastName": "Gaffalione",
+            "shortName": "Ty Gaf",
+            "license": "Ok\u00e4nd",
+            "silks": "tan"
+          },
+          "result": {
+            "place": 1,
+            "finalOdds": 9.75,
+            "startNumber": 11
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 975,
+              "finalOdds": 975
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 236,
+              "maxOdds": 331,
+              "odds": 238
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 672,
+              "potentialPayout": {
+                "value": 117200
+              },
+              "trend": 0.0012623861950271237
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06_97_9",
+      "date": "2026-12-06",
+      "number": 9,
+      "distance": 1006,
+      "startTime": "2026-12-06T22:23:37",
+      "scheduledStartTime": "2026-12-06T22:20:00",
+      "prize": "37500 (Pris i USD)",
+      "terms": [
+        "3-\u00e5riga och \u00e4ldre ston."
+      ],
+      "sport": "gallop",
+      "track": {
+        "id": 97,
+        "name": "Gulfstream Park",
+        "surface": "turf",
+        "countryCode": "US",
+        "sportSystemCode": "UG"
+      },
+      "result": {
+        "scratchings": [
+          3,
+          9
+        ]
+      },
+      "status": "results",
+      "mediaId": "2764331077309",
+      "pools": {
+        "vinnare": {
+          "@type": ".VinnarePool",
+          "id": "vinnare_2026-12-06_97_9",
+          "status": "results",
+          "timestamp": "2026-12-06 22:49:45",
+          "turnover": 1589500,
+          "result": {
+            "@type": ".VinnarePoolRaceResult",
+            "winners": [
+              {
+                "number": 1,
+                "odds": 325
+              }
+            ]
+          },
+          "betType": "vinnare"
+        },
+        "plats": {
+          "@type": ".PlatsPool",
+          "id": "plats_2026-12-06_97_9",
+          "status": "results",
+          "timestamp": "2026-12-06 22:49:45",
+          "turnover": 358100,
+          "result": {
+            "@type": ".PlatsPoolRaceResult",
+            "winners": {
+              "first": [
+                {
+                  "number": 1,
+                  "odds": 152
+                }
+              ],
+              "second": [
+                {
+                  "number": 7,
+                  "odds": 269
+                }
+              ],
+              "third": [
+                {
+                  "number": 8,
+                  "odds": 262
+                }
+              ]
+            }
+          },
+          "betType": "plats"
+        },
+        "komb": {
+          "@type": ".KombPool",
+          "id": "komb_2026-12-06_97_9",
+          "status": "results",
+          "timestamp": "2026-12-06 22:49:45",
+          "turnover": 3158200,
+          "result": {
+            "@type": ".KombPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  1,
+                  7
+                ],
+                "odds": 2912
+              }
+            ]
+          },
+          "betType": "komb"
+        },
+        "V4": {
+          "@type": ".Pool",
+          "result": {
+            "@type": ".MarkingBetRacePoolResult",
+            "systems": "187,2",
+            "value": {
+              "amount": 212200
+            },
+            "winners": [
+              1
+            ],
+            "reserveOrder": [
+              6,
+              1,
+              4,
+              2,
+              7,
+              8,
+              5,
+              3,
+              9
+            ]
+          }
+        }
+      },
+      "starts": [
+        {
+          "id": "2026-12-06_97_9_1",
+          "number": 1,
+          "postPosition": 1,
+          "distance": 1006,
+          "weight": 57000,
+          "horse": {
+            "name": "Great Venezuela",
+            "age": 5,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Victor",
+              "lastName": "Barboza, Jr.",
+              "shortName": "Vi Bar",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 5290753,
+            "color": "fux",
+            "owner": {
+              "name": "Orlyana Farm (Orlando Rafael Martin"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 10,
+                  "earnings": 230717500,
+                  "placement": {
+                    "3": 1,
+                    "2": 3,
+                    "1": 5
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 10,
+                  "earnings": 101557700,
+                  "placement": {
+                    "3": 5,
+                    "2": 0,
+                    "1": 3
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 35,
+                "earnings": 529075300,
+                "placement": {
+                  "3": 7,
+                  "2": 5,
+                  "1": 20
+                },
+                "records": [],
+                "winPercentage": 5714,
+                "placePercentage": 9142,
+                "earningsPerStart": 15116437,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 280
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Neolithic"
+              },
+              "mother": {
+                "name": "Pat M's Image"
+              },
+              "grandfather": {
+                "name": "Leroidesanimaux (BRZ)"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Diego",
+            "lastName": "Herrera",
+            "shortName": "Di Her",
+            "license": "Ok\u00e4nd",
+            "silks": "r\u00f6d och bl\u00e5 s"
+          },
+          "result": {
+            "place": 1,
+            "finalOdds": 3.25,
+            "startNumber": 1
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 325,
+              "finalOdds": 325
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 119,
+              "maxOdds": 156,
+              "odds": 152
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 2797,
+              "potentialPayout": {
+                "value": 212200
+              },
+              "trend": 0.0005416914566746533
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_9_2",
+          "number": 2,
+          "postPosition": 2,
+          "distance": 1006,
+          "weight": 54000,
+          "horse": {
+            "name": "Coco Abarrio",
+            "age": 4,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Carlos",
+              "lastName": "Perez",
+              "shortName": "Ca Per",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 1540268,
+            "color": "ok\u00e4nd",
+            "owner": {
+              "name": "Abarrio Stable, LLC and Berkels0813"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 6,
+                  "earnings": 42796300,
+                  "placement": {
+                    "3": 0,
+                    "2": 3,
+                    "1": 2
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 9,
+                  "earnings": 88940700,
+                  "placement": {
+                    "3": 4,
+                    "2": 3,
+                    "1": 1
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 17,
+                "earnings": 154026800,
+                "placement": {
+                  "3": 4,
+                  "2": 6,
+                  "1": 5
+                },
+                "records": [],
+                "winPercentage": 2941,
+                "placePercentage": 8823,
+                "earningsPerStart": 9060400,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1386
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Yoshida (JPN)"
+              },
+              "mother": {
+                "name": "Rattataptap"
+              },
+              "grandfather": {
+                "name": "Tapit"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Paco",
+            "lastName": "Lopez",
+            "shortName": "Pa Lop",
+            "license": "Ok\u00e4nd",
+            "silks": "vit"
+          },
+          "result": {
+            "finalOdds": 8.31,
+            "startNumber": 2
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 831
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 151,
+              "maxOdds": 304
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 790,
+              "potentialPayout": {
+                "value": 500600
+              },
+              "trend": -0.004065591197350185
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_9_3",
+          "number": 3,
+          "scratched": true,
+          "postPosition": 3,
+          "distance": 1006,
+          "weight": 56000,
+          "horse": {
+            "name": "Le Amazonia",
+            "age": 4,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Eniel",
+              "lastName": "Cordero",
+              "shortName": "En Cor",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 3112393,
+            "color": "brun",
+            "owner": {
+              "name": "Vicente Stella Stables LLC (Vicente"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 9,
+                  "earnings": 74949300,
+                  "placement": {
+                    "3": 0,
+                    "2": 5,
+                    "1": 2
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 13,
+                  "earnings": 196428500,
+                  "placement": {
+                    "3": 2,
+                    "2": 6,
+                    "1": 1
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 25,
+                "earnings": 311239300,
+                "placement": {
+                  "3": 2,
+                  "2": 13,
+                  "1": 4
+                },
+                "records": [],
+                "winPercentage": 1600,
+                "placePercentage": 7600,
+                "earningsPerStart": 12449572,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1004
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Practical Joke"
+              },
+              "mother": {
+                "name": "Oak Marsh"
+              },
+              "grandfather": {
+                "name": "First Samurai"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Miguel",
+            "lastName": "Vasquez",
+            "shortName": "Mi Vas",
+            "license": "Ok\u00e4nd",
+            "silks": "svart"
+          },
+          "result": {
+            "finalOdds": 0.0,
+            "startNumber": 3
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 0
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 0,
+              "maxOdds": 0
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 48,
+              "trend": -0.004099002343985927
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_9_4",
+          "number": 4,
+          "postPosition": 4,
+          "distance": 1006,
+          "weight": 54000,
+          "horse": {
+            "name": "Heir to the Roar",
+            "age": 7,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Victor",
+              "lastName": "Barboza, Jr.",
+              "shortName": "Vi Bar",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 2900687,
+            "color": "ok\u00e4nd",
+            "owner": {
+              "name": "Trinidad Enrique Stable, LLC (Trino"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 14,
+                  "earnings": 44607300,
+                  "placement": {
+                    "3": 0,
+                    "2": 6,
+                    "1": 2
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 13,
+                  "earnings": 111295500,
+                  "placement": {
+                    "3": 4,
+                    "2": 4,
+                    "1": 5
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 72,
+                "earnings": 290068700,
+                "placement": {
+                  "3": 12,
+                  "2": 12,
+                  "1": 23
+                },
+                "records": [],
+                "winPercentage": 3194,
+                "placePercentage": 6527,
+                "earningsPerStart": 4028731,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 748
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Do the Roar"
+              },
+              "mother": {
+                "name": "Future Heiress"
+              },
+              "grandfather": {
+                "name": "Wildcat Heir"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Junior",
+            "lastName": "Alvarado",
+            "shortName": "Ju Alv",
+            "license": "Ok\u00e4nd",
+            "silks": "svart"
+          },
+          "result": {
+            "finalOdds": 9.11,
+            "startNumber": 4
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 911
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 177,
+              "maxOdds": 374
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1060,
+              "potentialPayout": {
+                "value": 484200
+              },
+              "trend": 0.0063095873817820974
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_9_5",
+          "number": 5,
+          "postPosition": 5,
+          "distance": 1006,
+          "weight": 54000,
+          "horse": {
+            "name": "Love Actually",
+            "age": 4,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Joseph",
+              "lastName": "Orseno",
+              "shortName": "Jo Ors",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 853419,
+            "color": "brun",
+            "owner": {
+              "name": "Enjoy The Ride LLC"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 13,
+                  "earnings": 57293900,
+                  "placement": {
+                    "3": 3,
+                    "2": 2,
+                    "1": 1
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 5,
+                  "earnings": 18760500,
+                  "placement": {
+                    "3": 1,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 20,
+                "earnings": 85341900,
+                "placement": {
+                  "3": 4,
+                  "2": 4,
+                  "1": 1
+                },
+                "records": [],
+                "winPercentage": 500,
+                "placePercentage": 4500,
+                "earningsPerStart": 4267095,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 2460
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Caravaggio"
+              },
+              "mother": {
+                "name": "Deer Island Diva"
+              },
+              "grandfather": {
+                "name": "Unbridled Mate"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Mario",
+            "lastName": "Gutierrez",
+            "shortName": "Ma Gut",
+            "license": "Ok\u00e4nd",
+            "silks": "vit"
+          },
+          "result": {
+            "finalOdds": 18.93,
+            "startNumber": 5
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1893
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 208,
+              "maxOdds": 453
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 255,
+              "potentialPayout": {
+                "value": 1620000
+              },
+              "trend": 0.0024181597553434714
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_9_6",
+          "number": 6,
+          "postPosition": 6,
+          "distance": 1006,
+          "weight": 56000,
+          "horse": {
+            "name": "Tiffany Gold",
+            "age": 5,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Victor",
+              "lastName": "Barboza, Jr.",
+              "shortName": "Vi Bar",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 2176130,
+            "color": "fux",
+            "owner": {
+              "name": "Lean Entertainment, LLC (Leandra Le"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 6,
+                  "earnings": 106350000,
+                  "placement": {
+                    "3": 0,
+                    "2": 3,
+                    "1": 2
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 4,
+                  "earnings": 51127100,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 2
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 19,
+                "earnings": 217613000,
+                "placement": {
+                  "3": 1,
+                  "2": 3,
+                  "1": 7
+                },
+                "records": [],
+                "winPercentage": 3684,
+                "placePercentage": 5789,
+                "earningsPerStart": 11453315,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 573
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Speightster"
+              },
+              "mother": {
+                "name": "Bella Joy"
+              },
+              "grandfather": {
+                "name": "Kitten's Joy"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Edwin",
+            "lastName": "Gonzalez",
+            "shortName": "Ed Gon",
+            "license": "Ok\u00e4nd",
+            "silks": "gul och bl\u00e5"
+          },
+          "result": {
+            "finalOdds": 2.25,
+            "startNumber": 6
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 225
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 115,
+              "maxOdds": 138
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 4198,
+              "potentialPayout": {
+                "value": 176200
+              },
+              "trend": 0.004051201520475112
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_9_7",
+          "number": 7,
+          "postPosition": 7,
+          "distance": 1006,
+          "weight": 55000,
+          "horse": {
+            "name": "Vindicate Cha Cha",
+            "age": 5,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Michael",
+              "lastName": "Lerman",
+              "shortName": "Mi Ler",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 2895068,
+            "color": "brun",
+            "owner": {
+              "name": "Clear Stars Stable and Mitre Box St"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 9,
+                  "earnings": 46232600,
+                  "placement": {
+                    "3": 4,
+                    "2": 0,
+                    "1": 2
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 10,
+                  "earnings": 110677900,
+                  "placement": {
+                    "3": 3,
+                    "2": 0,
+                    "1": 4
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 39,
+                "earnings": 289506800,
+                "placement": {
+                  "3": 11,
+                  "2": 4,
+                  "1": 14
+                },
+                "records": [],
+                "winPercentage": 3589,
+                "placePercentage": 7435,
+                "earningsPerStart": 7423251,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1370
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Adios Charlie"
+              },
+              "mother": {
+                "name": "Glamalert"
+              },
+              "grandfather": {
+                "name": "Vindication"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Leonel",
+            "lastName": "Reyes",
+            "shortName": "Le Rey",
+            "license": "Ok\u00e4nd",
+            "silks": "svart"
+          },
+          "result": {
+            "place": 2,
+            "finalOdds": 11.17,
+            "startNumber": 7
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1117
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 169,
+              "maxOdds": 355,
+              "odds": 269
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 442,
+              "potentialPayout": {
+                "value": 960200
+              },
+              "trend": -0.0014753566070204588
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_9_8",
+          "number": 8,
+          "postPosition": 8,
+          "distance": 1006,
+          "weight": 55000,
+          "horse": {
+            "name": "Braganza",
+            "age": 7,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Elizabeth",
+              "lastName": "Dobles",
+              "shortName": "El Dob",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 3722204,
+            "color": "fux",
+            "owner": {
+              "name": "Imaginary Stables (John Guarnere)"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 4,
+                  "earnings": 4764400,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 10,
+                  "earnings": 45851800,
+                  "placement": {
+                    "3": 0,
+                    "2": 6,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 32,
+                "earnings": 372220400,
+                "placement": {
+                  "3": 0,
+                  "2": 10,
+                  "1": 4
+                },
+                "records": [],
+                "winPercentage": 1250,
+                "placePercentage": 4375,
+                "earningsPerStart": 11631887,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 4464
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Dialed In"
+              },
+              "mother": {
+                "name": "Gran Lioness"
+              },
+              "grandfather": {
+                "name": "Lion Heart"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Jose",
+            "lastName": "Morelos",
+            "shortName": "Jo Mor",
+            "license": "Ok\u00e4nd",
+            "silks": "lila"
+          },
+          "result": {
+            "place": 3,
+            "finalOdds": 18.48,
+            "startNumber": 8
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1848
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 165,
+              "maxOdds": 343,
+              "odds": 262
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 397,
+              "potentialPayout": {
+                "value": 1266700
+              },
+              "trend": -0.002852511564143241
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_9_9",
+          "number": 9,
+          "scratched": true,
+          "postPosition": 9,
+          "distance": 1006,
+          "weight": 54000,
+          "horse": {
+            "name": "Greenfield Cougar",
+            "age": 4,
+            "sex": "mare",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "David",
+              "lastName": "Fawkes",
+              "shortName": "Da Faw",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 1923234,
+            "color": "fux",
+            "owner": {
+              "name": "Steel City Stable and David Fawkes "
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 15,
+                  "earnings": 122194300,
+                  "placement": {
+                    "3": 1,
+                    "2": 2,
+                    "1": 7
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 14,
+                  "earnings": 70129100,
+                  "placement": {
+                    "3": 0,
+                    "2": 3,
+                    "1": 2
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 29,
+                "earnings": 192323400,
+                "placement": {
+                  "3": 1,
+                  "2": 5,
+                  "1": 9
+                },
+                "records": [],
+                "winPercentage": 3103,
+                "placePercentage": 5172,
+                "earningsPerStart": 6631841,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 844
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Breaking Lucky"
+              },
+              "mother": {
+                "name": "Cape Trios"
+              },
+              "grandfather": {
+                "name": "Cape Blanco (IRE)"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Tyler",
+            "lastName": "Gaffalione",
+            "shortName": "Ty Gaf",
+            "license": "Ok\u00e4nd",
+            "silks": "svart"
+          },
+          "result": {
+            "finalOdds": 0.0,
+            "startNumber": 9
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 0
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 0,
+              "maxOdds": 0
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 13,
+              "trend": -0.0008381784017754855
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06_97_10",
+      "date": "2026-12-06",
+      "number": 10,
+      "distance": 1006,
+      "startTime": "2026-12-06T22:57:22",
+      "scheduledStartTime": "2026-12-06T22:49:00",
+      "prize": "17500 (Pris i USD)",
+      "terms": [
+        "3-\u00e5riga och \u00e4ldre som inte har segrat mer \u00e4n 2 g\u00e5nger."
+      ],
+      "sport": "gallop",
+      "track": {
+        "id": 97,
+        "name": "Gulfstream Park",
+        "surface": "dirt",
+        "countryCode": "US",
+        "sportSystemCode": "UG"
+      },
+      "status": "ongoing",
+      "nextRace": true,
+      "pools": {
+        "vinnare": {
+          "@type": ".VinnarePool",
+          "id": "vinnare_2026-12-06_97_10",
+          "status": "starting",
+          "timestamp": "2026-12-06 22:58:25",
+          "turnover": 2673700,
+          "betType": "vinnare"
+        },
+        "plats": {
+          "@type": ".PlatsPool",
+          "id": "plats_2026-12-06_97_10",
+          "status": "starting",
+          "timestamp": "2026-12-06 22:58:25",
+          "turnover": 703100,
+          "betType": "plats"
+        }
+      },
+      "starts": [
+        {
+          "id": "2026-12-06_97_10_1",
+          "number": 1,
+          "postPosition": 1,
+          "distance": 1006,
+          "weight": 54000,
+          "horse": {
+            "name": "The Kid Is Back",
+            "age": 3,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Nicholas",
+              "lastName": "Palmer",
+              "shortName": "Ni Pal",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 444030,
+            "color": "ok\u00e4nd",
+            "owner": {
+              "name": "Vicino Racing Stables, Inc. (Frank "
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 7,
+                  "earnings": 44403000,
+                  "placement": {
+                    "3": 1,
+                    "2": 0,
+                    "1": 2
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 7,
+                "earnings": 44403000,
+                "placement": {
+                  "3": 1,
+                  "2": 0,
+                  "1": 2
+                },
+                "records": [],
+                "winPercentage": 2857,
+                "placePercentage": 4285,
+                "earningsPerStart": 6343285,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 2972
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Neolithic"
+              },
+              "mother": {
+                "name": "Belladini"
+              },
+              "grandfather": {
+                "name": "Bandini"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Jaime",
+            "lastName": "Torres",
+            "shortName": "Ja Tor",
+            "license": "Ok\u00e4nd",
+            "silks": "turkos"
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1083
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 172,
+              "maxOdds": 237
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 827,
+              "potentialPayout": {
+                "value": 642800
+              },
+              "trend": 0.0035321569854272067
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_10_2",
+          "number": 2,
+          "postPosition": 2,
+          "distance": 1006,
+          "weight": 55000,
+          "horse": {
+            "name": "Vintur",
+            "age": 3,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Renaldo",
+              "lastName": "Richards",
+              "shortName": "Re Ric",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 1225658,
+            "color": "fux",
+            "owner": {
+              "name": "Paula S. Capestro"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 2,
+                  "earnings": 99375100,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 1
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 7,
+                  "earnings": 23190600,
+                  "placement": {
+                    "3": 0,
+                    "2": 2,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 9,
+                "earnings": 122565800,
+                "placement": {
+                  "3": 0,
+                  "2": 2,
+                  "1": 1
+                },
+                "records": [],
+                "winPercentage": 1111,
+                "placePercentage": 3333,
+                "earningsPerStart": 13618422,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1136
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Violence"
+              },
+              "mother": {
+                "name": "Mecanique"
+              },
+              "grandfather": {
+                "name": "Maria's Mon"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Miguel",
+            "lastName": "Vasquez",
+            "shortName": "Mi Vas",
+            "license": "Ok\u00e4nd",
+            "silks": "r\u00f6d"
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1173
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 231,
+              "maxOdds": 333
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 523,
+              "potentialPayout": {
+                "value": 1032600
+              },
+              "trend": 0.0014572056373412662
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_10_3",
+          "number": 3,
+          "postPosition": 3,
+          "distance": 1006,
+          "weight": 56000,
+          "horse": {
+            "name": "Shinyhappygroovy",
+            "age": 4,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Nicholas",
+              "lastName": "Tomlinson",
+              "shortName": "Ni Tom",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 405162,
+            "color": "fux",
+            "owner": {
+              "name": "Amaty Racing Stables, Inc. (Dennis "
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 12,
+                  "earnings": 40516200,
+                  "placement": {
+                    "3": 3,
+                    "2": 2,
+                    "1": 2
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 12,
+                "earnings": 40516200,
+                "placement": {
+                  "3": 3,
+                  "2": 2,
+                  "1": 2
+                },
+                "records": [],
+                "winPercentage": 1666,
+                "placePercentage": 5833,
+                "earningsPerStart": 3376350,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 640
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Bucchero"
+              },
+              "mother": {
+                "name": "My Cousin Zinny"
+              },
+              "grandfather": {
+                "name": "Proud Citizen"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Samy",
+            "lastName": "Camacho",
+            "shortName": "Sa Cam",
+            "license": "Ok\u00e4nd",
+            "silks": "vit"
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 2128
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 275,
+              "maxOdds": 403
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1028,
+              "potentialPayout": {
+                "value": 540200
+              },
+              "trend": -0.004567208178411913
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_10_4",
+          "number": 4,
+          "postPosition": 4,
+          "distance": 1006,
+          "weight": 55000,
+          "horse": {
+            "name": "Macforce",
+            "age": 3,
+            "sex": "stallion",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Jose",
+              "lastName": "Gallegos",
+              "shortName": "Jo Gal",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 136524,
+            "color": "brun",
+            "owner": {
+              "name": "Amaty Racing Stables, Inc. (Dennis "
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 2,
+                  "earnings": 13652400,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 2
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 2,
+                "earnings": 13652400,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 2
+                },
+                "records": [],
+                "winPercentage": 10000,
+                "placePercentage": 10000,
+                "earningsPerStart": 6826200,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 880
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Maclean's Music"
+              },
+              "mother": {
+                "name": "Life Force"
+              },
+              "grandfather": {
+                "name": "Sky Mesa"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Jose",
+            "lastName": "Morelos",
+            "shortName": "Jo Mor",
+            "license": "Ok\u00e4nd",
+            "silks": "vit"
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 799
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 195,
+              "maxOdds": 275
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 1587,
+              "potentialPayout": {
+                "value": 419000
+              },
+              "trend": -0.012047826042138637
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_10_5",
+          "number": 5,
+          "postPosition": 5,
+          "distance": 1006,
+          "weight": 55000,
+          "horse": {
+            "name": "White Bullet",
+            "age": 3,
+            "sex": "stallion",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Fernando",
+              "lastName": "De La Cruz",
+              "shortName": "Fe De ",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 468827,
+            "color": "ok\u00e4nd",
+            "owner": {
+              "name": "Dommex Racing Stable"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 2,
+                  "earnings": 8785800,
+                  "placement": {
+                    "3": 0,
+                    "2": 1,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 9,
+                  "earnings": 38096900,
+                  "placement": {
+                    "3": 1,
+                    "2": 3,
+                    "1": 1
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 11,
+                "earnings": 46882700,
+                "placement": {
+                  "3": 1,
+                  "2": 4,
+                  "1": 1
+                },
+                "records": [],
+                "winPercentage": 909,
+                "placePercentage": 5454,
+                "earningsPerStart": 4262063,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1440
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Mor Spirit"
+              },
+              "mother": {
+                "name": "At First Glance"
+              },
+              "grandfather": {
+                "name": "Munnings"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Paco",
+            "lastName": "Lopez",
+            "shortName": "Pa Lop",
+            "license": "Ok\u00e4nd",
+            "silks": "forest gr\u00f6n"
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 235
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 146,
+              "maxOdds": 176
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 2151,
+              "potentialPayout": {
+                "value": 333700
+              },
+              "trend": 0.0019848984171047523
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_10_6",
+          "number": 6,
+          "postPosition": 6,
+          "distance": 1006,
+          "weight": 54000,
+          "horse": {
+            "name": "Itza Lock",
+            "age": 3,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Jose",
+              "lastName": "D'Angelo",
+              "shortName": "Jo D'A",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 939559,
+            "color": "brun",
+            "owner": {
+              "name": "Fugget About It Racing Stables, Twi"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 9,
+                  "earnings": 43743600,
+                  "placement": {
+                    "3": 2,
+                    "2": 0,
+                    "1": 4
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 15,
+                  "earnings": 50212300,
+                  "placement": {
+                    "3": 7,
+                    "2": 1,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 24,
+                "earnings": 93955900,
+                "placement": {
+                  "3": 9,
+                  "2": 1,
+                  "1": 4
+                },
+                "records": [],
+                "winPercentage": 1666,
+                "placePercentage": 5833,
+                "earningsPerStart": 3914829,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 2244
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Silver State"
+              },
+              "mother": {
+                "name": "Celtic Vow"
+              },
+              "grandfather": {
+                "name": "Broken Vow"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Leonel",
+            "lastName": "Reyes",
+            "shortName": "Le Rey",
+            "license": "Ok\u00e4nd",
+            "silks": "vit"
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 430
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 171,
+              "maxOdds": 236
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 2160,
+              "potentialPayout": {
+                "value": 307800
+              },
+              "trend": 0.00871578223024494
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_10_7",
+          "number": 7,
+          "postPosition": 7,
+          "distance": 1006,
+          "weight": 54000,
+          "horse": {
+            "name": "Gray Astray",
+            "age": 3,
+            "sex": "stallion",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Ruben",
+              "lastName": "Sierra",
+              "shortName": "Ru Sie",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 233996,
+            "color": "ok\u00e4nd",
+            "owner": {
+              "name": "Just For Fun Stable, Inc. (Ruben Si"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 1,
+                  "earnings": 334300,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 9,
+                  "earnings": 23065200,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 2
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 10,
+                "earnings": 23399600,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 2
+                },
+                "records": [],
+                "winPercentage": 2000,
+                "placePercentage": 2000,
+                "earningsPerStart": 2339960,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 2876
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Gone Astray"
+              },
+              "mother": {
+                "name": "Roaring Showers"
+              },
+              "grandfather": {
+                "name": "Do the Roar"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Jozbin",
+            "lastName": "Santana",
+            "shortName": "Jo San",
+            "license": "Ok\u00e4nd",
+            "silks": "bl\u00e5"
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 3211
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 771,
+              "maxOdds": 1127
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 272,
+              "potentialPayout": {
+                "value": 1911100
+              },
+              "trend": 0.0011154041141372174
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_10_8",
+          "number": 8,
+          "postPosition": 8,
+          "distance": 1006,
+          "weight": 56000,
+          "horse": {
+            "name": "Sticky McShnickens",
+            "age": 5,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Joseph",
+              "lastName": "Orseno",
+              "shortName": "Jo Ors",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 1596782,
+            "color": "fux",
+            "owner": {
+              "name": "Ironhorse Racing Stable, LLC (Harla"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 17,
+                  "earnings": 103851700,
+                  "placement": {
+                    "3": 5,
+                    "2": 8,
+                    "1": 2
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 11,
+                  "earnings": 45118100,
+                  "placement": {
+                    "3": 2,
+                    "2": 4,
+                    "1": 0
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 36,
+                "earnings": 159678200,
+                "placement": {
+                  "3": 10,
+                  "2": 12,
+                  "1": 2
+                },
+                "records": [],
+                "winPercentage": 555,
+                "placePercentage": 6666,
+                "earningsPerStart": 4435505,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 728
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Bucchero"
+              },
+              "mother": {
+                "name": "Compact Powder"
+              },
+              "grandfather": {
+                "name": "Street Cry (IRE)"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Diego",
+            "lastName": "Herrera",
+            "shortName": "Di Her",
+            "license": "Ok\u00e4nd",
+            "silks": "ljus bl\u00e5"
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1365
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 241,
+              "maxOdds": 348
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 884,
+              "potentialPayout": {
+                "value": 653600
+              },
+              "trend": 0.002353756014066982
+            }
+          }
+        },
+        {
+          "id": "2026-12-06_97_10_9",
+          "number": 9,
+          "postPosition": 9,
+          "distance": 1006,
+          "weight": 55000,
+          "horse": {
+            "name": "Inhonorofsonny",
+            "age": 3,
+            "sex": "gelding",
+            "handicap": 0,
+            "trainer": {
+              "id": 0,
+              "firstName": "Henry",
+              "lastName": "Collazo",
+              "shortName": "He Col",
+              "license": "Ok\u00e4nd"
+            },
+            "money": 346141,
+            "color": "fux",
+            "owner": {
+              "name": "Henco, Inc. (Henry Collazo)"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 1,
+                  "earnings": 343600,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 11,
+                  "earnings": 34270500,
+                  "placement": {
+                    "3": 2,
+                    "2": 3,
+                    "1": 2
+                  },
+                  "records": []
+                }
+              },
+              "life": {
+                "starts": 12,
+                "earnings": 34614100,
+                "placement": {
+                  "3": 2,
+                  "2": 3,
+                  "1": 2
+                },
+                "records": [],
+                "winPercentage": 1666,
+                "placePercentage": 5833,
+                "earningsPerStart": 2884508,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1160
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Bucchero"
+              },
+              "mother": {
+                "name": "Wholelotasoldier"
+              },
+              "grandfather": {
+                "name": "Lost Soldier"
+              }
+            }
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Yolber",
+            "lastName": "Torres",
+            "shortName": "Yo Tor",
+            "license": "Ok\u00e4nd",
+            "silks": "svart"
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1510
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 294,
+              "maxOdds": 431
+            },
+            "V4": {
+              "@type": ".MarkingBetStartPool",
+              "betDistribution": 568,
+              "potentialPayout": {
+                "value": 968500
+              },
+              "trend": -0.0025341691777718625
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "version": 1796594313079,
+  "newBettingSystem": true,
+  "type": "V4"
+}
