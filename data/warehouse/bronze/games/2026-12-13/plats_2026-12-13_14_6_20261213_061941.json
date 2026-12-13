@@ -1,0 +1,4606 @@
+{
+  "@type": ".Game",
+  "id": "plats_2026-12-13_14_6",
+  "status": "bettable",
+  "pools": {
+    "plats": {
+      "@type": ".PlatsPool",
+      "id": "plats_2026-12-13_14_6",
+      "status": "bettable",
+      "timestamp": "2026-12-13 07:06:00",
+      "turnover": 347100,
+      "betType": "plats"
+    }
+  },
+  "races": [
+    {
+      "id": "2026-12-13_14_6",
+      "name": "Svelands och BTR:s B-tr\u00e4narserie 2026 - Sp\u00e5rtrappa",
+      "date": "2026-12-13",
+      "number": 6,
+      "distance": 2640,
+      "startMethod": "auto",
+      "startTime": "2026-12-13T15:45:00",
+      "scheduledStartTime": "2026-12-13T15:45:00",
+      "prize": "Pris: 40.000-20.000-11.000-7.500-6.400-5.400-3.000-3.000 kr (8 prisplacerade). L\u00e4gst 1.500 kr till alla t\u00e4vlande. Prispengar max total: 106.800 kr.",
+      "terms": [
+        "3-\u00e5riga och \u00e4ldre 250.001 - 800.000 kr med h\u00f6gst 1500 po\u00e4ng i B-tr\u00e4ning. I oavbruten B-tr\u00e4ning fr.o.m. 261109. K\u00f6rsvenskrav kat. 2. K\u00f6rsvenner f\u00f6dda 081213 eller tidigare.",
+        "Hederspris till segrande h\u00e4sts \u00e4gare.",
+        "2640 m. Autostart. "
+      ],
+      "sport": "trot",
+      "track": {
+        "id": 14,
+        "name": "Eskilstuna",
+        "countryCode": "SE",
+        "sportSystemCode": "E"
+      },
+      "status": "upcoming",
+      "pools": {
+        "vinnare": {
+          "@type": ".VinnarePool",
+          "id": "vinnare_2026-12-13_14_6",
+          "status": "bettable",
+          "timestamp": "2026-12-13 07:18:00",
+          "turnover": 347100,
+          "betType": "vinnare"
+        },
+        "plats": {
+          "@type": ".PlatsPool",
+          "id": "plats_2026-12-13_14_6",
+          "status": "bettable",
+          "timestamp": "2026-12-13 07:06:00",
+          "turnover": 347100,
+          "betType": "plats"
+        }
+      },
+      "starts": [
+        {
+          "id": "2026-12-13_14_6_1",
+          "number": 1,
+          "scratched": true,
+          "postPosition": 1,
+          "distance": 2640,
+          "horse": {
+            "id": 778293,
+            "name": "Shenanigans",
+            "age": 6,
+            "sex": "gelding",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 12,
+                "tenths": 6
+              }
+            },
+            "trainer": {
+              "id": 639791,
+              "firstName": "Nathalie",
+              "lastName": "Engman",
+              "shortName": "Eng Na",
+              "location": "L\u00e4nghem",
+              "birth": 1991,
+              "homeTrack": {
+                "id": 6,
+                "name": "\u00c5by"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra f\u00f6r bolag",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 4,
+                    "earnings": 13000000,
+                    "placement": {
+                      "3": 0,
+                      "2": 0,
+                      "1": 3
+                    },
+                    "winPercentage": 7500
+                  },
+                  "2026": {
+                    "starts": 15,
+                    "earnings": 26450000,
+                    "placement": {
+                      "3": 2,
+                      "2": 4,
+                      "1": 2
+                    },
+                    "winPercentage": 1333
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              },
+              "colour": {
+                "code": "GU",
+                "text": "Gul",
+                "engText": "Yellow",
+                "changed": false
+              }
+            },
+            "money": 402100,
+            "color": "brun",
+            "homeTrack": {
+              "id": 6,
+              "name": "\u00c5by"
+            },
+            "owner": {
+              "id": 639792,
+              "name": "Engman Nathalie, Sexdrega"
+            },
+            "breeder": {
+              "id": 639792,
+              "name": "Engman Nathalie",
+              "location": "Sexdrega"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 4,
+                  "earnings": 13000000,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 3
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 15,
+                        "tenths": 2
+                      },
+                      "place": 1
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 17,
+                        "tenths": 0
+                      },
+                      "place": 1
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 15,
+                  "earnings": 26450000,
+                  "placement": {
+                    "3": 2,
+                    "2": 4,
+                    "1": 2
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 6
+                      },
+                      "place": 4
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 13,
+                        "tenths": 7
+                      },
+                      "place": 2
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 22,
+                "earnings": 40210000,
+                "placement": {
+                  "3": 2,
+                  "2": 4,
+                  "1": 5
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 6
+                    },
+                    "place": 4,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 6
+                    },
+                    "place": 3,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 7
+                    },
+                    "place": 2,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 7
+                    },
+                    "place": 2,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "L",
+                    "startMethod": "volte",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 15,
+                      "tenths": 7
+                    },
+                    "place": 5,
+                    "year": "2026"
+                  }
+                ],
+                "winPercentage": 2272,
+                "placePercentage": 5000,
+                "earningsPerStart": 1827727,
+                "startPoints": 1420
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1959
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 754756,
+                "name": "Canepa Hanover",
+                "nationality": "US"
+              },
+              "mother": {
+                "id": 699950,
+                "name": "Donna Mobile"
+              },
+              "grandfather": {
+                "id": 626941,
+                "name": "In Dix Huit",
+                "nationality": "IT"
+              }
+            }
+          },
+          "driver": {
+            "id": 740606,
+            "firstName": "Magnus A",
+            "lastName": "Djuse",
+            "shortName": "Dju MA",
+            "location": "Sigtuna",
+            "birth": 2000,
+            "homeTrack": {
+              "id": 5,
+              "name": "Solvalla"
+            },
+            "license": "K\u00f6rlicens kategori 1: k\u00f6ra",
+            "silks": "M\u00f6rkbl\u00e5, vitt axelparti; vit",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 1535,
+                  "earnings": 4631626300,
+                  "placement": {
+                    "3": 150,
+                    "2": 215,
+                    "1": 295
+                  },
+                  "winPercentage": 1921
+                },
+                "2026": {
+                  "starts": 1481,
+                  "earnings": 5080453900,
+                  "placement": {
+                    "3": 157,
+                    "2": 211,
+                    "1": 276
+                  },
+                  "winPercentage": 1863
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 0
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 0,
+              "maxOdds": 0
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_2",
+          "number": 2,
+          "postPosition": 2,
+          "distance": 2640,
+          "horse": {
+            "id": 772351,
+            "name": "Flys Popcorn",
+            "age": 7,
+            "sex": "gelding",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 12,
+                "tenths": 8
+              }
+            },
+            "trainer": {
+              "id": 784290,
+              "firstName": "Oskar",
+              "lastName": "Lundberg",
+              "shortName": "Lun Os",
+              "location": "Slite",
+              "birth": 1988,
+              "homeTrack": {
+                "id": 28,
+                "name": "Visby"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra f\u00f6r bolag",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 14,
+                    "earnings": 9240000,
+                    "placement": {
+                      "3": 2,
+                      "2": 0,
+                      "1": 2
+                    },
+                    "winPercentage": 1428
+                  },
+                  "2026": {
+                    "starts": 24,
+                    "earnings": 14500000,
+                    "placement": {
+                      "3": 3,
+                      "2": 5,
+                      "1": 1
+                    },
+                    "winPercentage": 416
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              },
+              "colour": {
+                "code": "GU",
+                "text": "Gul",
+                "engText": "Yellow",
+                "changed": false
+              }
+            },
+            "money": 412400,
+            "color": "brun",
+            "homeTrack": {
+              "id": 28,
+              "name": "Visby"
+            },
+            "owner": {
+              "id": 819358,
+              "name": "Injektion F\u00f6retagsutveckling AB, Slite"
+            },
+            "breeder": {
+              "id": 554773,
+              "name": "Stall Mardr\u00f6mmen HB",
+              "location": "Upplands V\u00e4sby"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 6,
+                  "earnings": 6140000,
+                  "placement": {
+                    "3": 1,
+                    "2": 0,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 8
+                      },
+                      "place": 1
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 17,
+                  "earnings": 12100000,
+                  "placement": {
+                    "3": 3,
+                    "2": 4,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 13,
+                        "tenths": 0
+                      },
+                      "place": 3
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 45,
+                "earnings": 41240000,
+                "placement": {
+                  "3": 5,
+                  "2": 9,
+                  "1": 5
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 8
+                    },
+                    "place": 1,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 0
+                    },
+                    "place": 3,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 8
+                    },
+                    "place": 1,
+                    "year": "2024"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 15,
+                      "tenths": 7
+                    },
+                    "place": 1,
+                    "year": "2023"
+                  }
+                ],
+                "winPercentage": 1111,
+                "placePercentage": 4222,
+                "earningsPerStart": 916444,
+                "startPoints": 895
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1493
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 740137,
+                "name": "The Bank",
+                "nationality": "US"
+              },
+              "mother": {
+                "id": 691388,
+                "name": "Fly the World"
+              },
+              "grandfather": {
+                "id": 484292,
+                "name": "Juliano Star",
+                "nationality": "FR"
+              }
+            }
+          },
+          "driver": {
+            "id": 816760,
+            "firstName": "Fredrik",
+            "lastName": "Plassen",
+            "shortName": "Pla Fr",
+            "location": "G\u00e4vle",
+            "birth": 2004,
+            "homeTrack": {
+              "id": 16,
+              "name": "G\u00e4vle"
+            },
+            "license": "K\u00f6rlicens kategori 1: k\u00f6ra",
+            "silks": "Svart, m\u00f6rkbl\u00e5 sidor,\u00e4rmb och axelk; sva",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 399,
+                  "earnings": 451460000,
+                  "placement": {
+                    "3": 27,
+                    "2": 47,
+                    "1": 62
+                  },
+                  "winPercentage": 1553
+                },
+                "2026": {
+                  "starts": 861,
+                  "earnings": 1298221400,
+                  "placement": {
+                    "3": 83,
+                    "2": 92,
+                    "1": 100
+                  },
+                  "winPercentage": 1161
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 716
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 425,
+              "maxOdds": 425
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_3",
+          "number": 3,
+          "postPosition": 3,
+          "distance": 2640,
+          "horse": {
+            "id": 780890,
+            "name": "Landing Field",
+            "age": 6,
+            "sex": "mare",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 12,
+                "tenths": 4
+              }
+            },
+            "trainer": {
+              "id": 544152,
+              "firstName": "Christian",
+              "lastName": "Riedl",
+              "shortName": "Rie Ch",
+              "location": "Eskilstuna",
+              "birth": 1985,
+              "homeTrack": {
+                "id": 14,
+                "name": "Eskilstuna"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+              "silks": "R\u00f6d/vit/bl\u00e5, tre delad; bl\u00e5",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 52,
+                    "earnings": 41348800,
+                    "placement": {
+                      "3": 3,
+                      "2": 3,
+                      "1": 2
+                    },
+                    "winPercentage": 384
+                  },
+                  "2026": {
+                    "starts": 103,
+                    "earnings": 75120000,
+                    "placement": {
+                      "3": 5,
+                      "2": 9,
+                      "1": 7
+                    },
+                    "winPercentage": 679
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              },
+              "colour": {
+                "code": "GU",
+                "text": "Gul",
+                "engText": "Yellow",
+                "changed": false
+              }
+            },
+            "money": 412600,
+            "color": "brun",
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "owner": {
+              "id": 852668,
+              "name": "Tunmar Engla, Eskilstuna"
+            },
+            "breeder": {
+              "id": 52483,
+              "name": "Stefan T.Z. Melander HB",
+              "location": "Enk\u00f6ping"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 14,
+                  "earnings": 16780000,
+                  "placement": {
+                    "3": 2,
+                    "2": 2,
+                    "1": 0
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 4
+                      },
+                      "place": 4
+                    },
+                    {
+                      "code": "L",
+                      "startMethod": "volte",
+                      "distance": "long",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 15,
+                        "tenths": 0
+                      },
+                      "place": 2
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 9,
+                  "earnings": 5300000,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 13,
+                        "tenths": 7
+                      },
+                      "place": 4
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 46,
+                "earnings": 41260000,
+                "placement": {
+                  "3": 5,
+                  "2": 3,
+                  "1": 3
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 4
+                    },
+                    "place": 4,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 6
+                    },
+                    "place": 6,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 15,
+                      "tenths": 3
+                    },
+                    "place": 2,
+                    "year": "2024"
+                  },
+                  {
+                    "code": "L",
+                    "startMethod": "volte",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 15,
+                      "tenths": 0
+                    },
+                    "place": 2,
+                    "year": "2025"
+                  }
+                ],
+                "winPercentage": 652,
+                "placePercentage": 2391,
+                "earningsPerStart": 896956,
+                "startPoints": 390
+              },
+              "lastFiveStarts": {
+                "averageOdds": 3443
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 731436,
+                "name": "Nuncio",
+                "nationality": "US"
+              },
+              "mother": {
+                "id": 744669,
+                "name": "Landing Gear"
+              },
+              "grandfather": {
+                "id": 484805,
+                "name": "Scarlet Knight",
+                "nationality": "US"
+              }
+            }
+          },
+          "driver": {
+            "id": 502022,
+            "firstName": "Peter G",
+            "lastName": "Norman",
+            "shortName": "Nor PG",
+            "location": "Sigtuna",
+            "birth": 1979,
+            "homeTrack": {
+              "id": 5,
+              "name": "Solvalla"
+            },
+            "license": "A-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+            "silks": "Bl\u00e5, ljbl\u00e5/vitt lodr\u00e4ttf\u00e4lt, rev; bl\u00e5",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 188,
+                  "earnings": 239235000,
+                  "placement": {
+                    "3": 23,
+                    "2": 22,
+                    "1": 15
+                  },
+                  "winPercentage": 797
+                },
+                "2026": {
+                  "starts": 283,
+                  "earnings": 433345000,
+                  "placement": {
+                    "3": 24,
+                    "2": 23,
+                    "1": 25
+                  },
+                  "winPercentage": 883
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 9999
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 1622,
+              "maxOdds": 1622
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_4",
+          "number": 4,
+          "postPosition": 4,
+          "distance": 2640,
+          "horse": {
+            "id": 803721,
+            "name": "Ehlert",
+            "nationality": "IT",
+            "age": 6,
+            "sex": "gelding",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 12,
+                "tenths": 1
+              }
+            },
+            "trainer": {
+              "id": 111608,
+              "firstName": "Heikki",
+              "lastName": "Jokela",
+              "shortName": "Jok He",
+              "location": "Torsh\u00e4lla",
+              "birth": 1964,
+              "homeTrack": {
+                "id": 14,
+                "name": "Eskilstuna"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra f\u00f6r bolag",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 1,
+                    "earnings": 150000,
+                    "placement": {
+                      "3": 0,
+                      "2": 0,
+                      "1": 0
+                    },
+                    "winPercentage": 0
+                  },
+                  "2026": {
+                    "starts": 2,
+                    "earnings": 4000000,
+                    "placement": {
+                      "3": 0,
+                      "2": 0,
+                      "1": 1
+                    },
+                    "winPercentage": 5000
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "AM",
+                "text": "Amerikansk",
+                "engText": "American",
+                "changed": false
+              },
+              "colour": {
+                "code": "BL",
+                "text": "Bl\u00e5",
+                "engText": "Blue",
+                "changed": false
+              }
+            },
+            "money": 475846,
+            "color": "brun",
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "owner": {
+              "id": 813315,
+              "name": "Jkj Transport AB, Eskilstuna"
+            },
+            "breeder": {
+              "id": 799862,
+              "name": "Copelan S.R.L.",
+              "location": "Italien"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 6,
+                  "earnings": 5957700,
+                  "placement": {
+                    "3": 1,
+                    "2": 1,
+                    "1": 2
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 2
+                      },
+                      "place": 1
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 14,
+                  "earnings": 10725000,
+                  "placement": {
+                    "3": 1,
+                    "2": 6,
+                    "1": 2
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 3
+                      },
+                      "place": 1
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 7
+                      },
+                      "place": 1
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 44,
+                "earnings": 47584600,
+                "placement": {
+                  "3": 6,
+                  "2": 8,
+                  "1": 11
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 1
+                    },
+                    "place": 1,
+                    "year": "2023"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 1
+                    },
+                    "place": 7,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 7
+                    },
+                    "place": 1,
+                    "year": "2026"
+                  }
+                ],
+                "winPercentage": 2500,
+                "placePercentage": 5681,
+                "earningsPerStart": 1081468,
+                "startPoints": 1417
+              },
+              "lastFiveStarts": {
+                "averageOdds": 2377
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 562580,
+                "name": "Love You",
+                "nationality": "FR"
+              },
+              "mother": {
+                "id": 726316,
+                "name": "Bachar",
+                "nationality": "IT"
+              },
+              "grandfather": {
+                "id": 6992,
+                "name": "Armbro Goal",
+                "nationality": "US"
+              }
+            }
+          },
+          "driver": {
+            "id": 600062,
+            "firstName": "Rikard N",
+            "lastName": "Skoglund",
+            "shortName": "Sko RN",
+            "location": "Sigtuna",
+            "birth": 1989,
+            "homeTrack": {
+              "id": 5,
+              "name": "Solvalla"
+            },
+            "license": "A-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+            "silks": "Bl\u00e5, vit stj\u00e4rna, vita \u00e4rms\u00f6mmar; bl\u00e5",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 1569,
+                  "earnings": 3318893500,
+                  "placement": {
+                    "3": 186,
+                    "2": 167,
+                    "1": 196
+                  },
+                  "winPercentage": 1249
+                },
+                "2026": {
+                  "starts": 1436,
+                  "earnings": 2634544700,
+                  "placement": {
+                    "3": 153,
+                    "2": 162,
+                    "1": 182
+                  },
+                  "winPercentage": 1267
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1210
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 267,
+              "maxOdds": 267
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_5",
+          "number": 5,
+          "postPosition": 5,
+          "distance": 2640,
+          "horse": {
+            "id": 792934,
+            "name": "Gretzky Brodde",
+            "age": 4,
+            "sex": "gelding",
+            "record": {
+              "code": "aL",
+              "startMethod": "auto",
+              "distance": "long",
+              "time": {
+                "minutes": 1,
+                "seconds": 12,
+                "tenths": 9
+              }
+            },
+            "trainer": {
+              "id": 710242,
+              "firstName": "Kim",
+              "lastName": "Moberg",
+              "shortName": "Mob Ki",
+              "location": "Upplands V\u00e4sby",
+              "birth": 1996,
+              "homeTrack": {
+                "id": 5,
+                "name": "Solvalla"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+              "silks": "Svart, guldf\u00e4rgade h\u00e4ngslen; svart",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 32,
+                    "earnings": 47400000,
+                    "placement": {
+                      "3": 3,
+                      "2": 6,
+                      "1": 5
+                    },
+                    "winPercentage": 1562
+                  },
+                  "2026": {
+                    "starts": 34,
+                    "earnings": 63420000,
+                    "placement": {
+                      "3": 5,
+                      "2": 5,
+                      "1": 7
+                    },
+                    "winPercentage": 2058
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": true
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              },
+              "colour": {
+                "code": "GU",
+                "text": "Gul",
+                "engText": "Yellow",
+                "changed": false
+              }
+            },
+            "money": 481400,
+            "color": "brun",
+            "homeTrack": {
+              "id": 5,
+              "name": "Solvalla"
+            },
+            "owner": {
+              "id": 642949,
+              "name": "Hans Holmberg Livs i Andersl\u00f6v AB"
+            },
+            "breeder": {
+              "id": 230444,
+              "name": "Brodda Stuteri AB",
+              "location": "Skurup"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 11,
+                  "earnings": 22250000,
+                  "placement": {
+                    "3": 0,
+                    "2": 4,
+                    "1": 2
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 3
+                      },
+                      "place": 1
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 8
+                      },
+                      "place": 2
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 9,
+                  "earnings": 25890000,
+                  "placement": {
+                    "3": 2,
+                    "2": 0,
+                    "1": 3
+                  },
+                  "records": [
+                    {
+                      "code": "aL",
+                      "startMethod": "auto",
+                      "distance": "long",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 9
+                      },
+                      "place": 3
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 5
+                      },
+                      "place": 1
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 20,
+                "earnings": 48140000,
+                "placement": {
+                  "3": 2,
+                  "2": 4,
+                  "1": 5
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 8
+                    },
+                    "place": 2,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 3
+                    },
+                    "place": 8,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 9
+                    },
+                    "place": 3,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 5
+                    },
+                    "place": 1,
+                    "year": "2026"
+                  }
+                ],
+                "winPercentage": 2500,
+                "placePercentage": 5500,
+                "earningsPerStart": 2407000,
+                "startPoints": 1064
+              },
+              "lastFiveStarts": {
+                "averageOdds": 458
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 553396,
+                "name": "S.J.'s Caviar",
+                "nationality": "US"
+              },
+              "mother": {
+                "id": 744904,
+                "name": "Glamour Brodda"
+              },
+              "grandfather": {
+                "id": 667295,
+                "name": "Ready Cash",
+                "nationality": "FR"
+              }
+            }
+          },
+          "driver": {
+            "id": 91416,
+            "firstName": "Per",
+            "lastName": "Lennartsson",
+            "shortName": "Len Pe",
+            "location": "Eskilstuna",
+            "birth": 1966,
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "license": "A-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+            "silks": "Svart, bl\u00e5 axlar, sidor och \u00e4rmb; sva",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 555,
+                  "earnings": 733710900,
+                  "placement": {
+                    "3": 51,
+                    "2": 59,
+                    "1": 46
+                  },
+                  "winPercentage": 828
+                },
+                "2026": {
+                  "starts": 386,
+                  "earnings": 575775000,
+                  "placement": {
+                    "3": 30,
+                    "2": 35,
+                    "1": 43
+                  },
+                  "winPercentage": 1113
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 387
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 201,
+              "maxOdds": 201
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_6",
+          "number": 6,
+          "postPosition": 6,
+          "distance": 2640,
+          "horse": {
+            "id": 787113,
+            "name": "Bys Yubraj",
+            "age": 5,
+            "sex": "gelding",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 11,
+                "tenths": 8
+              }
+            },
+            "trainer": {
+              "id": 741323,
+              "firstName": "Emil",
+              "lastName": "Sandblom",
+              "shortName": "San Em",
+              "location": "G\u00f6tene",
+              "birth": 1978,
+              "homeTrack": {
+                "id": 8,
+                "name": "Axevalla"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra f\u00f6r bolag",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 42,
+                    "earnings": 55090000,
+                    "placement": {
+                      "3": 5,
+                      "2": 6,
+                      "1": 4
+                    },
+                    "winPercentage": 952
+                  },
+                  "2026": {
+                    "starts": 40,
+                    "earnings": 33320000,
+                    "placement": {
+                      "3": 4,
+                      "2": 2,
+                      "1": 4
+                    },
+                    "winPercentage": 1000
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              },
+              "colour": {
+                "code": "GU",
+                "text": "Gul",
+                "engText": "Yellow",
+                "changed": false
+              }
+            },
+            "money": 493700,
+            "color": "ljusbrun",
+            "homeTrack": {
+              "id": 8,
+              "name": "Axevalla"
+            },
+            "owner": {
+              "id": 772370,
+              "name": "Duncarra AB, G\u00f6tene"
+            },
+            "breeder": {
+              "id": 772370,
+              "name": "Duncarra AB",
+              "location": "G\u00f6tene"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 13,
+                  "earnings": 17600000,
+                  "placement": {
+                    "3": 4,
+                    "2": 2,
+                    "1": 2
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 13,
+                        "tenths": 4
+                      },
+                      "place": 2
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 15,
+                        "tenths": 7
+                      },
+                      "place": 0
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 18,
+                  "earnings": 23290000,
+                  "placement": {
+                    "3": 3,
+                    "2": 2,
+                    "1": 3
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 11,
+                        "tenths": 8
+                      },
+                      "place": 3
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 15,
+                        "tenths": 5
+                      },
+                      "place": 7
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 43,
+                "earnings": 49370000,
+                "placement": {
+                  "3": 10,
+                  "2": 4,
+                  "1": 5
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 11,
+                      "tenths": 8
+                    },
+                    "place": 3,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 6
+                    },
+                    "place": 5,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 1
+                    },
+                    "place": 2,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 15,
+                      "tenths": 5
+                    },
+                    "place": 7,
+                    "year": "2026"
+                  }
+                ],
+                "winPercentage": 1162,
+                "placePercentage": 4418,
+                "earningsPerStart": 1148139,
+                "startPoints": 1469
+              },
+              "lastFiveStarts": {
+                "averageOdds": 2318
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 588796,
+                "name": "Maharajah"
+              },
+              "mother": {
+                "id": 691935,
+                "name": "Bahama Mama"
+              },
+              "grandfather": {
+                "id": 664401,
+                "name": "Clerk Magistrate",
+                "nationality": "US"
+              }
+            }
+          },
+          "driver": {
+            "id": 43521,
+            "firstName": "Carl Johan",
+            "lastName": "Jepson",
+            "shortName": "Jep CJ",
+            "location": "Karlstad",
+            "birth": 1977,
+            "homeTrack": {
+              "id": 15,
+              "name": "F\u00e4rjestad"
+            },
+            "license": "A-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+            "silks": "M\u00f6rkgr\u00f6n, svart axelparti och \u00e4rm; svart",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 1711,
+                  "earnings": 5109105900,
+                  "placement": {
+                    "3": 208,
+                    "2": 242,
+                    "1": 337
+                  },
+                  "winPercentage": 1969
+                },
+                "2026": {
+                  "starts": 1309,
+                  "earnings": 4084198900,
+                  "placement": {
+                    "3": 145,
+                    "2": 174,
+                    "1": 268
+                  },
+                  "winPercentage": 2047
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 347
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 156,
+              "maxOdds": 156
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_7",
+          "number": 7,
+          "postPosition": 7,
+          "distance": 2640,
+          "horse": {
+            "id": 766785,
+            "name": "Muscle Morique",
+            "age": 8,
+            "sex": "gelding",
+            "record": {
+              "code": "aM",
+              "startMethod": "auto",
+              "distance": "medium",
+              "time": {
+                "minutes": 1,
+                "seconds": 13,
+                "tenths": 6
+              }
+            },
+            "trainer": {
+              "id": 19900,
+              "firstName": "Stefan",
+              "lastName": "Dahl",
+              "shortName": "Dah St",
+              "location": "Vreta Kloster",
+              "birth": 1955,
+              "homeTrack": {
+                "id": 22,
+                "name": "Mantorp"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra f\u00f6r bolag",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 57,
+                    "earnings": 44830000,
+                    "placement": {
+                      "3": 4,
+                      "2": 5,
+                      "1": 4
+                    },
+                    "winPercentage": 701
+                  },
+                  "2026": {
+                    "starts": 39,
+                    "earnings": 14110000,
+                    "placement": {
+                      "3": 2,
+                      "2": 2,
+                      "1": 1
+                    },
+                    "winPercentage": 256
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "AM",
+                "text": "Amerikansk",
+                "engText": "American",
+                "changed": false
+              },
+              "colour": {
+                "code": "BL",
+                "text": "Bl\u00e5",
+                "engText": "Blue",
+                "changed": false
+              }
+            },
+            "money": 540800,
+            "color": "brun",
+            "homeTrack": {
+              "id": 22,
+              "name": "Mantorp"
+            },
+            "owner": {
+              "id": 575976,
+              "name": "Dahl Jaana, Vreta Kloster"
+            },
+            "breeder": {
+              "id": 773030,
+              "name": "Sk\u00f6ld Ingvar",
+              "location": "Nilsson J & Agrot N"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 13,
+                  "earnings": 18300000,
+                  "placement": {
+                    "3": 1,
+                    "2": 3,
+                    "1": 2
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 13,
+                        "tenths": 6
+                      },
+                      "place": 0
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 11,
+                  "earnings": 3780000,
+                  "placement": {
+                    "3": 1,
+                    "2": 0,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 3
+                      },
+                      "place": 0
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 15,
+                        "tenths": 6
+                      },
+                      "place": 3
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 54,
+                "earnings": 54080000,
+                "placement": {
+                  "3": 7,
+                  "2": 8,
+                  "1": 5
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 6
+                    },
+                    "place": 3,
+                    "year": "2022"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 6
+                    },
+                    "place": 0,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 5
+                    },
+                    "place": 3,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 15,
+                      "tenths": 0
+                    },
+                    "place": 4,
+                    "year": "2022"
+                  },
+                  {
+                    "code": "L",
+                    "startMethod": "volte",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 17,
+                      "tenths": 5
+                    },
+                    "place": 2,
+                    "year": "2022"
+                  }
+                ],
+                "winPercentage": 925,
+                "placePercentage": 3703,
+                "earningsPerStart": 1001481,
+                "startPoints": 293
+              },
+              "lastFiveStarts": {
+                "averageOdds": 3905
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 716611,
+                "name": "Muscle Massive",
+                "nationality": "US"
+              },
+              "mother": {
+                "id": 713068,
+                "name": "Happy Morique"
+              },
+              "grandfather": {
+                "id": 195521,
+                "name": "Enjoy Lavec"
+              }
+            }
+          },
+          "driver": {
+            "id": 740290,
+            "firstName": "Simon",
+            "lastName": "Riedl",
+            "shortName": "Rie Si",
+            "location": "Eskilstuna",
+            "birth": 2007,
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "license": "K\u00f6rlicens kategori 1: k\u00f6ra",
+            "silks": "Vit, m\u00f6rkbl\u00e5 axelklaffar och \u00e4rm; vit",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 4,
+                  "earnings": 1540000,
+                  "placement": {
+                    "3": 1,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "winPercentage": 0
+                },
+                "2026": {
+                  "starts": 135,
+                  "earnings": 57410000,
+                  "placement": {
+                    "3": 3,
+                    "2": 6,
+                    "1": 9
+                  },
+                  "winPercentage": 666
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 2610
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 827,
+              "maxOdds": 827
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_8",
+          "number": 8,
+          "postPosition": 8,
+          "distance": 2640,
+          "horse": {
+            "id": 779270,
+            "name": "Mellby Legacy",
+            "age": 6,
+            "sex": "mare",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 11,
+                "tenths": 6
+              }
+            },
+            "trainer": {
+              "id": 161779,
+              "firstName": "Johan",
+              "lastName": "Bergl\u00f6f",
+              "shortName": "Ber Jo",
+              "location": "Karlstad",
+              "birth": 1977,
+              "homeTrack": {
+                "id": 15,
+                "name": "F\u00e4rjestad"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra f\u00f6r bolag",
+              "silks": "Vit, regnb\u00e5ge, bl\u00e5 \u00e4rmar; bl\u00e5",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 0,
+                    "earnings": 0,
+                    "placement": {
+                      "3": 0,
+                      "2": 0,
+                      "1": 0
+                    },
+                    "winPercentage": 0
+                  },
+                  "2026": {
+                    "starts": 10,
+                    "earnings": 13663200,
+                    "placement": {
+                      "3": 1,
+                      "2": 3,
+                      "1": 0
+                    },
+                    "winPercentage": 0
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              },
+              "colour": {
+                "code": "GU",
+                "text": "Gul",
+                "engText": "Yellow",
+                "changed": false
+              }
+            },
+            "money": 595500,
+            "color": "brun",
+            "homeTrack": {
+              "id": 15,
+              "name": "F\u00e4rjestad"
+            },
+            "owner": {
+              "id": 814581,
+              "name": "Bergl\u00f6fs Energi AB, Karlstad"
+            },
+            "breeder": {
+              "id": 212799,
+              "name": "Mellby G\u00e5rd AB",
+              "location": "Malm\u00f6"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 11,
+                  "earnings": 37800000,
+                  "placement": {
+                    "3": 1,
+                    "2": 3,
+                    "1": 3
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 11,
+                        "tenths": 9
+                      },
+                      "place": 3
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 0
+                      },
+                      "place": 7
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 6,
+                  "earnings": 5200000,
+                  "placement": {
+                    "3": 0,
+                    "2": 1,
+                    "1": 0
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 11,
+                        "tenths": 6
+                      },
+                      "place": 6
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 26,
+                "earnings": 59550000,
+                "placement": {
+                  "3": 2,
+                  "2": 6,
+                  "1": 6
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 11,
+                      "tenths": 6
+                    },
+                    "place": 6,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 9
+                    },
+                    "place": 2,
+                    "year": "2024"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 6
+                    },
+                    "place": 2,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 0
+                    },
+                    "place": 7,
+                    "year": "2025"
+                  }
+                ],
+                "winPercentage": 2307,
+                "placePercentage": 5384,
+                "earningsPerStart": 2290384,
+                "startPoints": 670
+              },
+              "lastFiveStarts": {
+                "averageOdds": 2665
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 728595,
+                "name": "Up and Quick",
+                "nationality": "FR"
+              },
+              "mother": {
+                "id": 745551,
+                "name": "Mellby Goddess"
+              },
+              "grandfather": {
+                "id": 584617,
+                "name": "Going Kronos",
+                "nationality": "IT"
+              }
+            }
+          },
+          "driver": {
+            "id": 161607,
+            "firstName": "Bj\u00f6rn",
+            "lastName": "Goop",
+            "shortName": "Goo Bj",
+            "location": "Karlstad",
+            "birth": 1976,
+            "homeTrack": {
+              "id": 15,
+              "name": "F\u00e4rjestad"
+            },
+            "license": "A-tr\u00e4nare: (Sv/utland): tr\u00e4na, k\u00f6ra",
+            "silks": "Mbl\u00e5, guldf.midjeband, s\u00f6mmar; guld",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 1216,
+                  "earnings": 3577573200,
+                  "placement": {
+                    "3": 136,
+                    "2": 186,
+                    "1": 180
+                  },
+                  "winPercentage": 1480
+                },
+                "2026": {
+                  "starts": 1203,
+                  "earnings": 4279166300,
+                  "placement": {
+                    "3": 141,
+                    "2": 157,
+                    "1": 186
+                  },
+                  "winPercentage": 1546
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1309
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 551,
+              "maxOdds": 551
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_9",
+          "number": 9,
+          "postPosition": 9,
+          "distance": 2640,
+          "horse": {
+            "id": 780122,
+            "name": "Yatzy T\u00f6ll",
+            "age": 6,
+            "sex": "mare",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 13,
+                "tenths": 6
+              }
+            },
+            "trainer": {
+              "id": 743371,
+              "firstName": "Jan",
+              "lastName": "Gustavsson",
+              "shortName": "Gus Ja",
+              "location": "Sk\u00e4rblacka",
+              "birth": 1968,
+              "homeTrack": {
+                "id": 22,
+                "name": "Mantorp"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+              "silks": "Svart, silver/vit axelparti och \u00e4rmb; vi",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 34,
+                    "earnings": 26450000,
+                    "placement": {
+                      "3": 3,
+                      "2": 5,
+                      "1": 2
+                    },
+                    "winPercentage": 588
+                  },
+                  "2026": {
+                    "starts": 24,
+                    "earnings": 15070000,
+                    "placement": {
+                      "3": 1,
+                      "2": 1,
+                      "1": 1
+                    },
+                    "winPercentage": 416
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              },
+              "colour": {
+                "code": "GU",
+                "text": "Gul",
+                "engText": "Yellow",
+                "changed": false
+              }
+            },
+            "money": 502100,
+            "color": "svart",
+            "homeTrack": {
+              "id": 22,
+              "name": "Mantorp"
+            },
+            "owner": {
+              "id": 786544,
+              "name": "Gustavsson Jan & Strandberg Linda"
+            },
+            "breeder": {
+              "id": 802763,
+              "name": "Stall Vinterligan HB & Carlsson Inge"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 21,
+                  "earnings": 19090000,
+                  "placement": {
+                    "3": 1,
+                    "2": 3,
+                    "1": 2
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 2
+                      },
+                      "place": 4
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 3
+                      },
+                      "place": 1
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 15,
+                  "earnings": 11740000,
+                  "placement": {
+                    "3": 1,
+                    "2": 1,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 13,
+                        "tenths": 6
+                      },
+                      "place": 0
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 13,
+                        "tenths": 8
+                      },
+                      "place": 5
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 57,
+                "earnings": 50210000,
+                "placement": {
+                  "3": 5,
+                  "2": 7,
+                  "1": 5
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 6
+                    },
+                    "place": 0,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 2
+                    },
+                    "place": 4,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 4
+                    },
+                    "place": 7,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 8
+                    },
+                    "place": 5,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "L",
+                    "startMethod": "volte",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 1
+                    },
+                    "place": 2,
+                    "year": "2026"
+                  }
+                ],
+                "winPercentage": 877,
+                "placePercentage": 2982,
+                "earningsPerStart": 880877,
+                "startPoints": 377
+              },
+              "lastFiveStarts": {
+                "averageOdds": 2658
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 754192,
+                "name": "Django Riff",
+                "nationality": "FR"
+              },
+              "mother": {
+                "id": 690820,
+                "name": "Network Broline"
+              },
+              "grandfather": {
+                "id": 607181,
+                "name": "Exploit Caf",
+                "nationality": "IT"
+              }
+            }
+          },
+          "driver": {
+            "id": 605915,
+            "firstName": "Ole Johan",
+            "lastName": "\u00d6stre",
+            "shortName": "\u00d6st OJ",
+            "location": "Norge",
+            "birth": 1989,
+            "homeTrack": {
+              "id": 15,
+              "name": "F\u00e4rjestad"
+            },
+            "license": "A-tr\u00e4nare: (Sv/utland): tr\u00e4na, k\u00f6ra",
+            "silks": "Bl\u00e5, vita sidor, \u00e4rmbindlar; vit",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 522,
+                  "earnings": 530459400,
+                  "placement": {
+                    "3": 46,
+                    "2": 43,
+                    "1": 46
+                  },
+                  "winPercentage": 881
+                },
+                "2026": {
+                  "starts": 897,
+                  "earnings": 1113306300,
+                  "placement": {
+                    "3": 85,
+                    "2": 77,
+                    "1": 98
+                  },
+                  "winPercentage": 1092
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 5136
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 588,
+              "maxOdds": 588
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_10",
+          "number": 10,
+          "postPosition": 10,
+          "distance": 2640,
+          "horse": {
+            "id": 768163,
+            "name": "Icebreaker D.S.",
+            "age": 8,
+            "sex": "gelding",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 13,
+                "tenths": 2
+              }
+            },
+            "trainer": {
+              "id": 802941,
+              "firstName": "Frida",
+              "lastName": "Koskela",
+              "shortName": "Kos Fr",
+              "location": "Eskilstuna",
+              "birth": 2008,
+              "homeTrack": {
+                "id": 14,
+                "name": "Eskilstuna"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra, rida",
+              "silks": "R\u00f6d,svart axelparti och 2delad \u00e4rm;svart",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 0,
+                    "earnings": 0,
+                    "placement": {
+                      "3": 0,
+                      "2": 0,
+                      "1": 0
+                    },
+                    "winPercentage": 0
+                  },
+                  "2026": {
+                    "starts": 8,
+                    "earnings": 2890000,
+                    "placement": {
+                      "3": 0,
+                      "2": 1,
+                      "1": 0
+                    },
+                    "winPercentage": 0
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              },
+              "colour": {
+                "code": "GU",
+                "text": "Gul",
+                "engText": "Yellow",
+                "changed": false
+              }
+            },
+            "money": 503799,
+            "color": "brun",
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "owner": {
+              "id": 839948,
+              "name": "Koskela Training StablesKB, Eskilstuna"
+            },
+            "breeder": {
+              "id": 759155,
+              "name": "Sixtensson Nina",
+              "location": "K\u00f6ping"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 21,
+                  "earnings": 9240000,
+                  "placement": {
+                    "3": 2,
+                    "2": 2,
+                    "1": 0
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 13,
+                        "tenths": 2
+                      },
+                      "place": 7
+                    },
+                    {
+                      "code": "K",
+                      "startMethod": "volte",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 6
+                      },
+                      "place": 3
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 18,
+                  "earnings": 7710000,
+                  "placement": {
+                    "3": 2,
+                    "2": 3,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 7
+                      },
+                      "place": 0
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 1
+                      },
+                      "place": 0
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 90,
+                "earnings": 50379900,
+                "placement": {
+                  "3": 8,
+                  "2": 14,
+                  "1": 3
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 2
+                    },
+                    "place": 7,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 7
+                    },
+                    "place": 0,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 8
+                    },
+                    "place": 8,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "K",
+                    "startMethod": "volte",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 3
+                    },
+                    "place": 5,
+                    "year": "2024"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 1
+                    },
+                    "place": 0,
+                    "year": "2026"
+                  }
+                ],
+                "winPercentage": 333,
+                "placePercentage": 2777,
+                "earningsPerStart": 559776,
+                "startPoints": 355
+              },
+              "lastFiveStarts": {
+                "averageOdds": 12458
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 589308,
+                "name": "Yarrah Boko"
+              },
+              "mother": {
+                "id": 698337,
+                "name": "De Nofretete",
+                "nationality": "US"
+              },
+              "grandfather": {
+                "id": 568973,
+                "name": "Andover Hall",
+                "nationality": "US"
+              }
+            }
+          },
+          "driver": {
+            "id": 802941,
+            "firstName": "Frida",
+            "lastName": "Koskela",
+            "shortName": "Kos Fr",
+            "location": "Eskilstuna",
+            "birth": 2008,
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra, rida",
+            "silks": "R\u00f6d,svart axelparti och 2delad \u00e4rm;svart",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 29,
+                  "earnings": 15946000,
+                  "placement": {
+                    "3": 4,
+                    "2": 4,
+                    "1": 6
+                  },
+                  "winPercentage": 2068
+                },
+                "2026": {
+                  "starts": 60,
+                  "earnings": 22990000,
+                  "placement": {
+                    "3": 6,
+                    "2": 7,
+                    "1": 1
+                  },
+                  "winPercentage": 166
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 9999
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 4507,
+              "maxOdds": 4507
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_11",
+          "number": 11,
+          "postPosition": 11,
+          "distance": 2640,
+          "horse": {
+            "id": 774605,
+            "name": "Even You",
+            "age": 7,
+            "sex": "gelding",
+            "record": {
+              "code": "aM",
+              "startMethod": "auto",
+              "distance": "medium",
+              "time": {
+                "minutes": 1,
+                "seconds": 12,
+                "tenths": 5
+              }
+            },
+            "trainer": {
+              "id": 1283,
+              "firstName": "Per K",
+              "lastName": "Anderson",
+              "shortName": "And PK",
+              "location": "Flen",
+              "birth": 1951,
+              "homeTrack": {
+                "id": 14,
+                "name": "Eskilstuna"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+              "silks": "R\u00f6d, vitt axelparti och s\u00f6mmar; r\u00f6d",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 28,
+                    "earnings": 12880000,
+                    "placement": {
+                      "3": 2,
+                      "2": 1,
+                      "1": 2
+                    },
+                    "winPercentage": 714
+                  },
+                  "2026": {
+                    "starts": 22,
+                    "earnings": 14980000,
+                    "placement": {
+                      "3": 2,
+                      "2": 3,
+                      "1": 2
+                    },
+                    "winPercentage": 909
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              },
+              "colour": {
+                "code": "GU",
+                "text": "Gul",
+                "engText": "Yellow",
+                "changed": false
+              }
+            },
+            "money": 566600,
+            "color": "brun",
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "owner": {
+              "id": 532077,
+              "name": "Larsson Kjell & Anderson Per"
+            },
+            "breeder": {
+              "id": 595894,
+              "name": "Andersson Leif & Lena"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 17,
+                  "earnings": 9880000,
+                  "placement": {
+                    "3": 1,
+                    "2": 1,
+                    "1": 2
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 5
+                      },
+                      "place": 3
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 13,
+                        "tenths": 2
+                      },
+                      "place": 2
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 18,
+                  "earnings": 13640000,
+                  "placement": {
+                    "3": 2,
+                    "2": 3,
+                    "1": 2
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 7
+                      },
+                      "place": 0
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 13,
+                        "tenths": 1
+                      },
+                      "place": 4
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 67,
+                "earnings": 56660000,
+                "placement": {
+                  "3": 8,
+                  "2": 7,
+                  "1": 10
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 6
+                    },
+                    "place": 6,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 5
+                    },
+                    "place": 3,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 5
+                    },
+                    "place": 3,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 1
+                    },
+                    "place": 4,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "L",
+                    "startMethod": "volte",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 6
+                    },
+                    "place": 4,
+                    "year": "2025"
+                  }
+                ],
+                "winPercentage": 1492,
+                "placePercentage": 3731,
+                "earningsPerStart": 845671,
+                "startPoints": 755
+              },
+              "lastFiveStarts": {
+                "averageOdds": 4172
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 728447,
+                "name": "Solvato",
+                "nationality": "US"
+              },
+              "mother": {
+                "id": 552446,
+                "name": "Even Southwind"
+              },
+              "grandfather": {
+                "id": 2456,
+                "name": "Alf Palema",
+                "nationality": "US"
+              }
+            }
+          },
+          "driver": {
+            "id": 67622,
+            "firstName": "Sven-\u00c5ke",
+            "lastName": "Eriksson",
+            "shortName": "Eri S\u00c5",
+            "location": "Malmk\u00f6ping",
+            "birth": 1960,
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+            "silks": "Vit, svart br\u00f6stband, rev\u00e4r; vit",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 2,
+                  "earnings": 790000,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "winPercentage": 0
+                },
+                "2026": {
+                  "starts": 4,
+                  "earnings": 5350000,
+                  "placement": {
+                    "3": 1,
+                    "2": 1,
+                    "1": 1
+                  },
+                  "winPercentage": 2500
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 5742
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 1550,
+              "maxOdds": 1550
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_12",
+          "number": 12,
+          "postPosition": 12,
+          "distance": 2640,
+          "horse": {
+            "id": 751189,
+            "name": "Dontloosememate",
+            "age": 10,
+            "sex": "gelding",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 11,
+                "tenths": 1
+              }
+            },
+            "trainer": {
+              "id": 551327,
+              "firstName": "Monia",
+              "lastName": "Svensson",
+              "shortName": "Sve Mo",
+              "location": "Katrineholm",
+              "birth": 1988,
+              "homeTrack": {
+                "id": 14,
+                "name": "Eskilstuna"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra f\u00f6r bolag",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 0,
+                    "earnings": 0,
+                    "placement": {
+                      "3": 0,
+                      "2": 0,
+                      "1": 0
+                    },
+                    "winPercentage": 0
+                  },
+                  "2026": {
+                    "starts": 6,
+                    "earnings": 2300000,
+                    "placement": {
+                      "3": 0,
+                      "2": 1,
+                      "1": 0
+                    },
+                    "winPercentage": 0
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              },
+              "colour": {
+                "code": "GU",
+                "text": "Gul",
+                "engText": "Yellow",
+                "changed": false
+              }
+            },
+            "money": 705995,
+            "color": "brun",
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "owner": {
+              "id": 551328,
+              "name": "Svensson Monia, Katrineholm"
+            },
+            "breeder": {
+              "id": 674609,
+              "name": "Oscarsson J, S",
+              "location": "K & N"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 6,
+                  "earnings": 2300000,
+                  "placement": {
+                    "3": 0,
+                    "2": 1,
+                    "1": 0
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 4
+                      },
+                      "place": 0
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 82,
+                "earnings": 70599500,
+                "placement": {
+                  "3": 11,
+                  "2": 11,
+                  "1": 5
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 11,
+                      "tenths": 1
+                    },
+                    "place": 3,
+                    "year": "2022"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 9
+                    },
+                    "place": 2,
+                    "year": "2021"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 7
+                    },
+                    "place": 0,
+                    "year": "2021"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 15,
+                      "tenths": 2
+                    },
+                    "place": 5,
+                    "year": "2020"
+                  },
+                  {
+                    "code": "L",
+                    "startMethod": "volte",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 17,
+                      "tenths": 2
+                    },
+                    "place": 4,
+                    "year": "2020"
+                  }
+                ],
+                "winPercentage": 609,
+                "placePercentage": 3292,
+                "earningsPerStart": 860969,
+                "startPoints": 401
+              },
+              "lastFiveStarts": {
+                "averageOdds": 5982
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 741746,
+                "name": "Bold Eagle",
+                "nationality": "FR"
+              },
+              "mother": {
+                "id": 601142,
+                "name": "Possesive Lilly",
+                "nationality": "US"
+              },
+              "grandfather": {
+                "id": 478959,
+                "name": "Self Possessed",
+                "nationality": "US"
+              }
+            }
+          },
+          "driver": {
+            "id": 829033,
+            "firstName": "Lukas",
+            "lastName": "Berglind",
+            "shortName": "Ber Lu",
+            "location": "Str\u00e4ngn\u00e4s",
+            "birth": 2005,
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+            "silks": "Gr\u00f6n, svart \u00e4rm; gr\u00f6n",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 8,
+                  "earnings": 1940000,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "winPercentage": 0
+                },
+                "2026": {
+                  "starts": 40,
+                  "earnings": 15310000,
+                  "placement": {
+                    "3": 2,
+                    "2": 2,
+                    "1": 1
+                  },
+                  "winPercentage": 250
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 9999
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 2295,
+              "maxOdds": 2295
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_13",
+          "number": 13,
+          "postPosition": 13,
+          "distance": 2640,
+          "horse": {
+            "id": 779196,
+            "name": "Little Richard",
+            "age": 6,
+            "sex": "gelding",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 12,
+                "tenths": 6
+              }
+            },
+            "trainer": {
+              "id": 72061,
+              "firstName": "H\u00e5kan B",
+              "lastName": "Svensson",
+              "shortName": "Sve HB",
+              "location": "Eskilstuna",
+              "birth": 1961,
+              "homeTrack": {
+                "id": 14,
+                "name": "Eskilstuna"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+              "silks": "Bl\u00e5, stj p\u00e5 axp, rosa/vita s\u00f6mmar; vit",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 35,
+                    "earnings": 47920000,
+                    "placement": {
+                      "3": 1,
+                      "2": 6,
+                      "1": 6
+                    },
+                    "winPercentage": 1714
+                  },
+                  "2026": {
+                    "starts": 59,
+                    "earnings": 61190000,
+                    "placement": {
+                      "3": 5,
+                      "2": 3,
+                      "1": 6
+                    },
+                    "winPercentage": 1016
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              },
+              "colour": {
+                "code": "GU",
+                "text": "Gul",
+                "engText": "Yellow",
+                "changed": false
+              }
+            },
+            "money": 670100,
+            "color": "fux",
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "owner": {
+              "id": 826119,
+              "name": "Svensson H\u00e5kan B, m fl"
+            },
+            "breeder": {
+              "id": 169359,
+              "name": "Nordin Kristina & Svensson H\u00e5kan B"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 9,
+                  "earnings": 15590000,
+                  "placement": {
+                    "3": 1,
+                    "2": 1,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 6
+                      },
+                      "place": 0
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 15,
+                        "tenths": 0
+                      },
+                      "place": 7
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 16,
+                  "earnings": 14020000,
+                  "placement": {
+                    "3": 2,
+                    "2": 0,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 9
+                      },
+                      "place": 7
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 0
+                      },
+                      "place": 3
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 42,
+                "earnings": 67010000,
+                "placement": {
+                  "3": 6,
+                  "2": 4,
+                  "1": 7
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 6
+                    },
+                    "place": 0,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 0
+                    },
+                    "place": 3,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 0
+                    },
+                    "place": 0,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 0
+                    },
+                    "place": 3,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "L",
+                    "startMethod": "volte",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 3
+                    },
+                    "place": 6,
+                    "year": "2026"
+                  }
+                ],
+                "winPercentage": 1666,
+                "placePercentage": 4047,
+                "earningsPerStart": 1595476,
+                "startPoints": 485
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1941
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 617124,
+                "name": "Orlando Vici",
+                "nationality": "FR"
+              },
+              "mother": {
+                "id": 639302,
+                "name": "Govinda"
+              },
+              "grandfather": {
+                "id": 161030,
+                "name": "Super Arnie",
+                "nationality": "US"
+              }
+            }
+          },
+          "driver": {
+            "id": 559112,
+            "firstName": "Roy Atle",
+            "lastName": "Ruud Nilsen",
+            "shortName": "Ruu RA",
+            "location": "Koppom",
+            "birth": 1979,
+            "homeTrack": {
+              "id": 31,
+              "name": "\u00c5rj\u00e4ng"
+            },
+            "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+            "silks": "Svart, guld axelklaffar; svart",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 135,
+                  "earnings": 146214200,
+                  "placement": {
+                    "3": 11,
+                    "2": 14,
+                    "1": 18
+                  },
+                  "winPercentage": 1333
+                },
+                "2026": {
+                  "starts": 274,
+                  "earnings": 233802700,
+                  "placement": {
+                    "3": 26,
+                    "2": 30,
+                    "1": 21
+                  },
+                  "winPercentage": 766
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1366
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 629,
+              "maxOdds": 629
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_14",
+          "number": 14,
+          "postPosition": 14,
+          "distance": 2640,
+          "horse": {
+            "id": 775029,
+            "name": "Rarely Access",
+            "nationality": "US",
+            "age": 8,
+            "sex": "gelding",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 12,
+                "tenths": 6
+              }
+            },
+            "trainer": {
+              "id": 559190,
+              "firstName": "Lillian",
+              "lastName": "Uglebjerg",
+              "shortName": "Ugl Li",
+              "location": "Sp\u00e5nga",
+              "birth": 1979,
+              "homeTrack": {
+                "id": 5,
+                "name": "Solvalla"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra f\u00f6r bolag",
+              "silks": "Bl\u00e5, vitt axelparti och h\u00e4ngslen; bl\u00e5",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 18,
+                    "earnings": 18680000,
+                    "placement": {
+                      "3": 2,
+                      "2": 2,
+                      "1": 1
+                    },
+                    "winPercentage": 555
+                  },
+                  "2026": {
+                    "starts": 22,
+                    "earnings": 28050600,
+                    "placement": {
+                      "3": 3,
+                      "2": 5,
+                      "1": 2
+                    },
+                    "winPercentage": 909
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "AM",
+                "text": "Amerikansk",
+                "engText": "American",
+                "changed": false
+              },
+              "colour": {
+                "code": "BL",
+                "text": "Bl\u00e5",
+                "engText": "Blue",
+                "changed": false
+              }
+            },
+            "money": 764362,
+            "color": "brun",
+            "homeTrack": {
+              "id": 5,
+              "name": "Solvalla"
+            },
+            "owner": {
+              "id": 691086,
+              "name": "Uglebjerg Lillian, Sp\u00e5nga"
+            },
+            "breeder": {
+              "id": 601886,
+              "name": "Allev. Della Serenissima Ss",
+              "location": "Italien"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 11,
+                  "earnings": 12891700,
+                  "placement": {
+                    "3": 0,
+                    "2": 1,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aL",
+                      "startMethod": "auto",
+                      "distance": "long",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 13,
+                        "tenths": 4
+                      },
+                      "place": 1
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 7
+                      },
+                      "place": 7
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 19,
+                  "earnings": 27000600,
+                  "placement": {
+                    "3": 3,
+                    "2": 5,
+                    "1": 2
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 12,
+                        "tenths": 7
+                      },
+                      "place": 1
+                    },
+                    {
+                      "code": "L",
+                      "startMethod": "volte",
+                      "distance": "long",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 2
+                      },
+                      "place": 5
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 77,
+                "earnings": 76436200,
+                "placement": {
+                  "3": 12,
+                  "2": 12,
+                  "1": 11
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 6
+                    },
+                    "place": 3,
+                    "year": "2024"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 12,
+                      "tenths": 7
+                    },
+                    "place": 1,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 4
+                    },
+                    "place": 1,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "K",
+                    "startMethod": "volte",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 17,
+                      "tenths": 1
+                    },
+                    "place": 1,
+                    "year": "2022"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 3
+                    },
+                    "place": 2,
+                    "year": "2026"
+                  },
+                  {
+                    "code": "L",
+                    "startMethod": "volte",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 2
+                    },
+                    "place": 5,
+                    "year": "2026"
+                  }
+                ],
+                "winPercentage": 1428,
+                "placePercentage": 4545,
+                "earningsPerStart": 992677,
+                "startPoints": 1388
+              },
+              "lastFiveStarts": {
+                "averageOdds": 3038
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 721257,
+                "name": "Readly Express"
+              },
+              "mother": {
+                "id": 727710,
+                "name": "Rare Wise As",
+                "nationality": "IT"
+              },
+              "grandfather": {
+                "id": 463269,
+                "name": "Varenne",
+                "nationality": "IT"
+              }
+            }
+          },
+          "driver": {
+            "id": 70381,
+            "firstName": "Jorma",
+            "lastName": "Kontio",
+            "shortName": "Kon Jo",
+            "location": "Enk\u00f6ping",
+            "birth": 1953,
+            "homeTrack": {
+              "id": 5,
+              "name": "Solvalla"
+            },
+            "license": "A-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+            "silks": "Bl\u00e5, vit br\u00f6stband och bl\u00e5 \u00e4rmar; vit",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 1072,
+                  "earnings": 1294433500,
+                  "placement": {
+                    "3": 94,
+                    "2": 94,
+                    "1": 110
+                  },
+                  "winPercentage": 1026
+                },
+                "2026": {
+                  "starts": 743,
+                  "earnings": 938024400,
+                  "placement": {
+                    "3": 65,
+                    "2": 71,
+                    "1": 72
+                  },
+                  "winPercentage": 969
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 836
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 121,
+              "maxOdds": 121
+            }
+          }
+        },
+        {
+          "id": "2026-12-13_14_6_15",
+          "number": 15,
+          "postPosition": 15,
+          "distance": 2640,
+          "horse": {
+            "id": 767129,
+            "name": "Peach",
+            "age": 8,
+            "sex": "gelding",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 11,
+                "tenths": 6
+              }
+            },
+            "trainer": {
+              "id": 19900,
+              "firstName": "Stefan",
+              "lastName": "Dahl",
+              "shortName": "Dah St",
+              "location": "Vreta Kloster",
+              "birth": 1955,
+              "homeTrack": {
+                "id": 22,
+                "name": "Mantorp"
+              },
+              "license": "B-tr\u00e4nare: tr\u00e4na, k\u00f6ra f\u00f6r bolag",
+              "statistics": {
+                "years": {
+                  "2025": {
+                    "starts": 57,
+                    "earnings": 44830000,
+                    "placement": {
+                      "3": 4,
+                      "2": 5,
+                      "1": 4
+                    },
+                    "winPercentage": 701
+                  },
+                  "2026": {
+                    "starts": 39,
+                    "earnings": 14110000,
+                    "placement": {
+                      "3": 2,
+                      "2": 2,
+                      "1": 1
+                    },
+                    "winPercentage": 256
+                  }
+                }
+              }
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": true,
+              "type": {
+                "code": "AM",
+                "text": "Amerikansk",
+                "engText": "American",
+                "changed": false
+              },
+              "colour": {
+                "code": "BL",
+                "text": "Bl\u00e5",
+                "engText": "Blue",
+                "changed": false
+              }
+            },
+            "money": 765800,
+            "color": "fux",
+            "homeTrack": {
+              "id": 22,
+              "name": "Mantorp"
+            },
+            "owner": {
+              "id": 840766,
+              "name": "Dahl Jaana, m fl"
+            },
+            "breeder": {
+              "id": 782873,
+              "name": "Dahl Jaana"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 16,
+                  "earnings": 14520000,
+                  "placement": {
+                    "3": 2,
+                    "2": 0,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 11,
+                        "tenths": 6
+                      },
+                      "place": 3
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 14,
+                        "tenths": 5
+                      },
+                      "place": 0
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 7,
+                  "earnings": 1980000,
+                  "placement": {
+                    "3": 0,
+                    "2": 1,
+                    "1": 0
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 15,
+                        "tenths": 0
+                      },
+                      "place": 5
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 15,
+                        "tenths": 7
+                      },
+                      "place": 0
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 64,
+                "earnings": 76580000,
+                "placement": {
+                  "3": 8,
+                  "2": 6,
+                  "1": 10
+                },
+                "records": [
+                  {
+                    "code": "aK",
+                    "startMethod": "auto",
+                    "distance": "short",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 11,
+                      "tenths": 6
+                    },
+                    "place": 3,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aM",
+                    "startMethod": "auto",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 13,
+                      "tenths": 3
+                    },
+                    "place": 4,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "aL",
+                    "startMethod": "auto",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 6
+                    },
+                    "place": 5,
+                    "year": "2023"
+                  },
+                  {
+                    "code": "M",
+                    "startMethod": "volte",
+                    "distance": "medium",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 5
+                    },
+                    "place": 0,
+                    "year": "2025"
+                  },
+                  {
+                    "code": "L",
+                    "startMethod": "volte",
+                    "distance": "long",
+                    "time": {
+                      "minutes": 1,
+                      "seconds": 14,
+                      "tenths": 4
+                    },
+                    "place": 7,
+                    "year": "2024"
+                  }
+                ],
+                "winPercentage": 1562,
+                "placePercentage": 3750,
+                "earningsPerStart": 1196562,
+                "startPoints": 370
+              },
+              "lastFiveStarts": {
+                "averageOdds": 5321
+              }
+            },
+            "pedigree": {
+              "father": {
+                "id": 553396,
+                "name": "S.J.'s Caviar",
+                "nationality": "US"
+              },
+              "mother": {
+                "id": 650750,
+                "name": "Fruitcake"
+              },
+              "grandfather": {
+                "id": 484292,
+                "name": "Juliano Star",
+                "nationality": "FR"
+              }
+            }
+          },
+          "driver": {
+            "id": 659515,
+            "firstName": "Oskar J",
+            "lastName": "Andersson",
+            "shortName": "And OJ",
+            "location": "Sala",
+            "birth": 1992,
+            "homeTrack": {
+              "id": 14,
+              "name": "Eskilstuna"
+            },
+            "license": "A-tr\u00e4nare: tr\u00e4na, k\u00f6ra",
+            "silks": "M\u00f6rkbl\u00e5, orange br\u00f6stband och romber; mbl\u00e5",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 415,
+                  "earnings": 549582800,
+                  "placement": {
+                    "3": 46,
+                    "2": 44,
+                    "1": 48
+                  },
+                  "winPercentage": 1156
+                },
+                "2026": {
+                  "starts": 452,
+                  "earnings": 561215900,
+                  "placement": {
+                    "3": 57,
+                    "2": 51,
+                    "1": 39
+                  },
+                  "winPercentage": 862
+                }
+              }
+            }
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 2093
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 680,
+              "maxOdds": 680
+            }
+          }
+        }
+      ],
+      "mergedPools": [
+        {
+          "name": "A",
+          "betTypes": [
+            "vinnare",
+            "plats",
+            "komb",
+            "tvilling",
+            "trio"
+          ]
+        }
+      ]
+    }
+  ],
+  "version": 1797142686692,
+  "newBettingSystem": true,
+  "type": "plats"
+}
