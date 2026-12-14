@@ -41,8 +41,10 @@ jobs:
           git config --global user.name "GitHub Action"
           git config --global user.email "action@github.com"
 
+          mkdir -p data/warehouse/bronze/vpool
+
           push_data() {
-            git add data/warehouse/bronze/vpool/ 2>/dev/null
+            git add data/warehouse/bronze/vpool/ 2>/dev/null || true
             git commit -m "Automated V-pool snapshots [skip ci]" >/dev/null 2>&1 || { echo "No changes to push"; return 0; }
             for i in 1 2 3 4; do
               if git pull --rebase origin master && git push origin master; then
