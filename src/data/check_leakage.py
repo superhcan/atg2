@@ -1,3 +1,4 @@
+import os
 import pandas as pd
 from sqlalchemy import create_engine
 
@@ -7,7 +8,7 @@ db_config = {
     "port": "5432",
     "database": "atg_db",
     "user": "atg",
-    "password": "atgpass"
+    "password": os.environ["ATG_DB_PASSWORD"]  # sätt i miljön, se .env.local
 }
 connection_str = f"postgresql+psycopg2://{db_config['user']}:{db_config['password']}@{db_config['host']}:{db_config['port']}/{db_config['database']}"
 engine = create_engine(connection_str)

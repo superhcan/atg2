@@ -1,3 +1,4 @@
+import os
 # -*- coding: utf-8 -*-
 import click
 import logging
@@ -18,7 +19,7 @@ def main(output_filepath):
         "port": "5432",
         "database": "atg_db",
         "user": "atg",
-        "password": "atgpass"
+        "password": os.environ["ATG_DB_PASSWORD"]  # sätt i miljön, se .env.local
     }
 
     from sqlalchemy import create_engine
