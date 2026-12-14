@@ -91,4 +91,17 @@ V75 återkom först 28 november och har bara ett par omgångar. Den testas på s
 
 ## 7. Tillägg (ange datum)
 
-(Tomt.)
+### 2026-12-14 (kväll, före all vpool-data): praktisk speltidpunkt
+
+Det är inte realistiskt att hinna lägga ett spel 1 minut före start. Därför gäller:
+
+- **Primär mätpunkt för praktiskt bruk är `offset = 5` (5 minuter före start)**, med `offset = 15` som
+  andra alternativ. `offset = 1` behålls som idealfall att jämföra mot.
+- Testet körs alltså tre gånger, en gång per mätpunkt: reglerna B och C beräknas på andelar och odds vid
+  mätpunkten, men utfallet (vilka hästar som vann) är det riktiga. Då mäter vi precis det en spelare kan göra.
+  Kör: `python3 src/data/analyze_vpool.py --offset 5` (och `--offset 15`, `--offset 1`).
+- Hypotesen och beslutsreglerna i avsnitt 4 och 5 är oförändrade och gäller för varje mätpunkt var för sig.
+  En kant som bara finns vid `offset = 1` räknas som obekräftad för praktiskt bruk.
+- Om `V` vid `offset = 5` är klart lägre än vid `offset = 1`, betyder det att andelarna rör sig för mycket
+  sista minuterna för att reglerna ska gå att spela för hand.
+- Inga regler ändras. Det är bara mätpunkten som preciseras.
