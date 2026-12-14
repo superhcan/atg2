@@ -1,0 +1,77 @@
+name: ATG V-Pool Monitor
+
+# Sparar V-spelens publikandelar (betDistribution) och odds 30, 15, 5 och 1 minut före
+# första avdelningens start. Tre pass som överlappar något, så att en försenad cron
+# inte gör att vi missar tidpunkter. Dubbletter tas bort vid analys (behåll första raden).
+on:
+  schedule:
+    - cron: '37 7 * * *'    # Pass 1: 08:37 CET (lunch och tidiga eftermiddagsspel)
+    - cron: '37 12 * * *'   # Pass 2: 13:37 CET (eftermiddag, V75 på lördagar)
+    - cron: '7 17 * * *'    # Pass 3: 18:07 CET (kvällsspel)
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: 'Max antal timmar att köra'
+        required: false
+        default: '5.2'
+
+jobs:
+  vpool:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run V-pool monitor
+        env:
+          VPOOL_OFFSETS: '30,15,5,1'
+          VPOOL_DURATION_HOURS: ${{ github.event.inputs.hours || (github.event.schedule == '37 12 * * *' && '4.6') || (github.event.schedule == '7 17 * * *' && '4.9') || '5.2' }}
+        run: |
+          export PYTHONPATH=.
+          git config --global user.name "GitHub Action"
+          git config --global user.email "action@github.com"
+
+          push_data() {
+            git add data/warehouse/bronze/vpool/ 2>/dev/null
+            git commit -m "Automated V-pool snapshots [skip ci]" >/dev/null 2>&1 || { echo "No changes to push"; return 0; }
+            for i in 1 2 3 4; do
+              if git pull --rebase origin master && git push origin master; then
+                return 0
+              fi
+              git rebase --abort 2>/dev/null || true
+              echo "Push attempt $i failed, retrying"
+              sleep $((RANDOM % 10 + 5))
+            done
+            echo "Push failed after retries (data stays in this run's logs only)"
+          }
+
+          # Kör bevakaren i bakgrunden och logga till fil
+          python3 src/data/vpool_monitor.py > vpool.log 2>&1 &
+          PID=$!
+
+          SECONDS_PASSED=0
+          while kill -0 $PID 2>/dev/null; do
+            sleep 30
+            SECONDS_PASSED=$((SECONDS_PASSED + 30))
+            # Pusha var 10:e minut så att inget går förlorat om jobbet avbryts
+            if [ $SECONDS_PASSED -ge 600 ]; then
+              SECONDS_PASSED=0
+              push_data
+              echo "--- Latest log entries ---"
+              tail -n 12 vpool.log
+            fi
+          done
+
+          echo "--- Final monitor log ---"
+          tail -n 30 vpool.log
+          push_data
