@@ -80,9 +80,9 @@ Tidigast utvärdering när det finns minst **300 V3-spel och 300 V4-spel** med `
    andelar 1 minut före. Om de skiljer sig mer än jag räknat med, minskar kanten. Det är vad vpool-datan ska visa.
 3. **Holdout för litet.** November (13:e november och bakåt) ger bara 29 V3-spel. Det går inte att avgöra något.
 4. **Små potter.** V3-omsättning är i median ca 31 000 kr, nedre decilen ca 7 800 kr. En insats på 30 till 100 kr
-   påverkar utbetalningen (utspädning ca 0,5 % i simuleringen, större i de minsta potterna).
+   påverkar utbetalningen (utspädning sänkte simulerad ROI med ca 1 till 2 procentenheter, mer i de minsta potterna).
 5. **Hög varians.** Träffprocenten per spel är 8–10 % för V3 med dessa regler. Månadsvis ROI ligger mellan -95 % och +250 %.
-6. **Bortvalda spel.** 44 av 2 033 spel saknade vinnare i någon avdelning (inställda, kopplade) och ingår inte.
+6. **Bortvalda spel.** 44 av 2 033 spel hade ingen komplett vinnardata i någon avdelning (bl.a. inställda) och ingår inte.
 
 ## 6b. Vad vi inte påstår
 
