@@ -2,10 +2,16 @@ name: ATG JIT Odds Monitor
 
 on:
   schedule:
-    - cron: '30 8 * * *'   # Pass 1: 09:30 CET (Lunch/EM)
-    - cron: '0 14 * * *'   # Pass 2: 15:00 CET (EM/Kväll)
-    - cron: '30 18 * * *'  # Pass 3: 19:30 CET (Sen kväll + slutresultat)
+    # GitHub försenar eller hoppar över schemalagda körningar. Därför startar vi varje timme
+    # (en körning åt gången, se concurrency) i stället för tre fasta pass. En körning som inte
+    # hittar några aktiva lopp avslutar sig själv efter någon minut.
+    - cron: '23 * * * *'
   workflow_dispatch:
+
+# Bara en körning åt gången. En väntande körning startar när den pågående är klar.
+concurrency:
+  group: odds-monitor
+  cancel-in-progress: false
 
 jobs:
   monitor:
@@ -58,6 +64,13 @@ jobs:
           
           echo "--- Final monitor log ---"
           tail -n 20 monitor.log
+
+          # Körningar som inte tog några snapshots (t.ex. nattstarter) hoppar över Silver/Gold,
+          # annars hämtas hela dagen om vid varje timstart.
+          if ! grep -q "Tar snapshot" monitor.log; then
+            echo "Inga snapshots i den här körningen. Hoppar över Silver/Gold-uppdateringen."
+            exit 0
+          fi
           
           # När passet avslutas: Hämta slutresultat och uppdatera Silver + Gold (inkl. oddstrender)
           python3 -c "
