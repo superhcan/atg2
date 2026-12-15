@@ -1,7 +1,8 @@
-from datetime import datetime
+from datetime import datetime, timedelta
 
 from src.data.vpool_monitor import (
     DEFAULT_OFFSETS,
+    VPoolMonitor,
     compact,
     due_offset,
     num,
@@ -60,3 +61,34 @@ def test_compact_extracts_distribution_and_scratches():
     assert rec["turnover"] == 1000 and rec["systems"] == 5 and rec["jackpot"] == 7
     assert rec["legs"][0]["starts"] == [[1, 349, 250, 130, 0], [2, 0, None, None, 1]]
     assert rec["cols"] == ["n", "bd", "win_odds", "place_min", "scr"]
+
+
+class _FakeClient:
+    def get_calendar(self, day):
+        return {"games": {}}
+
+    def get_game(self, gid):
+        raise AssertionError("inga spel att hämta")
+
+
+def _run_fake(tmp_path, keep_alive, hours):
+    t = {"now": datetime.fromisoformat("2026-12-15T22:00:00"), "sleeps": 0}
+
+    def sleep(sec):
+        t["now"] += timedelta(seconds=sec)
+        t["sleeps"] += 1
+
+    mon = VPoolMonitor(_FakeClient(), out_dir=str(tmp_path), now_fn=lambda: t["now"], sleep_fn=sleep)
+    mon.run(max_hours=hours, keep_alive=keep_alive)
+    return t
+
+
+def test_run_exits_early_when_no_games_without_keep_alive(tmp_path):
+    t = _run_fake(tmp_path, keep_alive=False, hours=5)
+    assert (t["now"] - datetime.fromisoformat("2026-12-15T22:00:00")) < timedelta(hours=1)
+
+
+def test_run_keep_alive_waits_until_time_limit(tmp_path):
+    t = _run_fake(tmp_path, keep_alive=True, hours=2)
+    waited = t["now"] - datetime.fromisoformat("2026-12-15T22:00:00")
+    assert timedelta(hours=2) < waited < timedelta(hours=2, minutes=5)

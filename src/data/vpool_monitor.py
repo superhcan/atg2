@@ -256,7 +256,8 @@ class VPoolMonitor:
                 pending = True
         return pending
 
-    def run(self, max_hours=5.5):
+    def run(self, max_hours=5.5, keep_alive=False):
+        """keep_alive=True: avsluta inte när dagens spel är klara, vänta på nästa dags (för körning i kedja)."""
         start = self.now()
         log.info("Startar V-pool-monitor, max %.1f h, tidpunkter %s", max_hours, list(self.offsets))
         self.load_existing()
@@ -270,6 +271,9 @@ class VPoolMonitor:
             except Exception as e:  # noqa: BLE001  (ett fel får inte stoppa bevakningen)
                 log.error("Fel i loopen: %s", e)
                 self.sleep(60)
+                continue
+            if keep_alive:
+                self.sleep(self.poll if pending else 60)
                 continue
             if not self.games:
                 empty_rounds += 1
@@ -301,7 +305,7 @@ def main():
             print(f"{g['id']:28s} första start {g['start']:%H:%M}  (om {(g['start'] - now).total_seconds() / 60:6.0f} min)  tidpunkter: "
                   + ", ".join(f"{(g['start'] - timedelta(minutes=o)):%H:%M}" for o in sorted(offsets, reverse=True)))
         return
-    mon.run(max_hours=args.hours)
+    mon.run(max_hours=args.hours, keep_alive=os.getenv("VPOOL_KEEP_ALIVE", "0") == "1")
 
 
 if __name__ == "__main__":
