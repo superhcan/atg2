@@ -5,7 +5,7 @@ on:
     # GitHub försenar eller hoppar över schemalagda körningar. Därför startar vi varje timme
     # (en körning åt gången, se concurrency) i stället för tre fasta pass. En körning som inte
     # hittar några aktiva lopp avslutar sig själv efter någon minut.
-    - cron: '23 * * * *'
+    - cron: '24 * * * *'
   workflow_dispatch:
 
 # Bara en körning åt gången. En väntande körning startar när den pågående är klar.
