@@ -1,19 +1,24 @@
 name: ATG V-Pool Monitor
 
 # Sparar V-spelens publikandelar (betDistribution) och odds 30, 15, 5 och 1 minut före
-# första avdelningens start. Tre pass som överlappar något, så att en försenad cron
-# inte gör att vi missar tidpunkter. Dubbletter tas bort vid analys (behåll första raden).
+# första avdelningens start. Startar varje timme och körs en i taget, så att försenade eller
+# bortfallna cron-körningar inte gör att vi missar tidpunkter. Dubbletter tas bort vid analys.
 on:
   schedule:
-    - cron: '37 7 * * *'    # Pass 1: 08:37 CET (lunch och tidiga eftermiddagsspel)
-    - cron: '37 12 * * *'   # Pass 2: 13:37 CET (eftermiddag, V75 på lördagar)
-    - cron: '7 17 * * *'    # Pass 3: 18:07 CET (kvällsspel)
+    # GitHub försenar eller hoppar över schemalagda körningar. Därför startar vi varje timme
+    # (bara en körning åt gången, se concurrency) i stället för att lita på tre fasta pass.
+    - cron: '7 * * * *'
   workflow_dispatch:
     inputs:
       hours:
         description: 'Max antal timmar att köra'
         required: false
         default: '5.2'
+
+# Bara en körning åt gången. En väntande körning startar när den pågående är klar.
+concurrency:
+  group: vpool-monitor
+  cancel-in-progress: false
 
 jobs:
   vpool:
@@ -35,7 +40,7 @@ jobs:
       - name: Run V-pool monitor
         env:
           VPOOL_OFFSETS: '30,15,5,1'
-          VPOOL_DURATION_HOURS: ${{ github.event.inputs.hours || (github.event.schedule == '37 12 * * *' && '4.6') || (github.event.schedule == '7 17 * * *' && '4.9') || '5.2' }}
+          VPOOL_DURATION_HOURS: ${{ github.event.inputs.hours || '5.0' }}
         run: |
           export PYTHONPATH=.
           git config --global user.name "GitHub Action"
