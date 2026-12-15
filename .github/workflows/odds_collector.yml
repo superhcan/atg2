@@ -1,12 +1,17 @@
 name: ATG JIT Odds Monitor
 
+# GitHubs schema (cron) är opålitligt för det här repot, så jobbet startar sig självt:
+# varje körning pågår i cirka 5,5 timmar och startar sedan nästa körning med workflow_dispatch.
+# Cron finns kvar som reservstart. Bara en körning pågår åt gången (concurrency).
 on:
   schedule:
-    # GitHub försenar eller hoppar över schemalagda körningar. Därför startar vi varje timme
-    # (en körning åt gången, se concurrency) i stället för tre fasta pass. En körning som inte
-    # hittar några aktiva lopp avslutar sig själv efter någon minut.
     - cron: '24 * * * *'
   workflow_dispatch:
+    inputs:
+      hours:
+        description: 'Max antal timmar att köra'
+        required: false
+        default: '5.5'
 
 # Bara en körning åt gången. En väntande körning startar när den pågående är klar.
 concurrency:
@@ -18,6 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: write
     timeout-minutes: 360 # GitHubs hårda maxgräns (6 timmar)
     steps:
       - uses: actions/checkout@v5
@@ -33,7 +39,8 @@ jobs:
         
       - name: Run JIT Odds Monitor & Update Silver/Gold
         env:
-          MONITOR_DURATION_HOURS: 5.85 # 5h 51m (lämnar 9 min marginal för start + slutjobb)
+          MONITOR_DURATION_HOURS: ${{ github.event.inputs.hours || '5.5' }}
+          ODDS_KEEP_ALIVE: '1' # väntar på nästa lopp i stället för att avsluta
         run: |
           export PYTHONPATH=.
           # Kör bevakaren i bakgrunden och spara loggen till fil
@@ -80,14 +87,19 @@ jobs:
           from src.data.silver_parser import SilverParser
           from src.data.gold_analyzer import GoldAnalyzer
           
-          today = datetime.now(ZoneInfo('Europe/Stockholm')).strftime('%Y-%m-%d')
-          print(f'Uppdaterar Bronze/Silver/Gold för {today}...')
-          ATGClient().crawl_day(today)
+          from datetime import timedelta
+          now = datetime.now(ZoneInfo('Europe/Stockholm'))
+          # Igår också, eftersom körningarna inte längre slutar efter dagens sista lopp
+          days = [(now - timedelta(days=1)).strftime('%Y-%m-%d'), now.strftime('%Y-%m-%d')]
+          client = ATGClient()
           parser = SilverParser()
-          parser.parse_games_to_races(today)
-          parser.parse_results(today)
-          parser.parse_odds_time_series(today)
-          GoldAnalyzer().create_daily_summary(today)
+          for day in days:
+              print(f'Uppdaterar Bronze/Silver/Gold för {day}...')
+              client.crawl_day(day)
+              parser.parse_games_to_races(day)
+              parser.parse_results(day)
+              parser.parse_odds_time_series(day)
+              GoldAnalyzer().create_daily_summary(day)
           "
           
           # Sista pushen sparar både bronze, silver och gold
@@ -95,3 +107,10 @@ jobs:
           git add data/warehouse/
           git commit -m "Final JIT odds & Silver/Gold update [skip ci]" || echo "No changes"
           git push origin master || echo "Final push failed"
+
+      # Startar nästa körning i kedjan, även om steget ovan misslyckades.
+      - name: Start next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run odds_collector.yml --ref master -f hours=5.5
