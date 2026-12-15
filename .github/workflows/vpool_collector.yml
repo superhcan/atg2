@@ -7,7 +7,7 @@ on:
   schedule:
     # GitHub försenar eller hoppar över schemalagda körningar. Därför startar vi varje timme
     # (bara en körning åt gången, se concurrency) i stället för att lita på tre fasta pass.
-    - cron: '7 * * * *'
+    - cron: '8 * * * *'
   workflow_dispatch:
     inputs:
       hours:
