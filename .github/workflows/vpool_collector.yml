@@ -1,21 +1,23 @@
 name: ATG V-Pool Monitor
 
 # Sparar V-spelens publikandelar (betDistribution) och odds 30, 15, 5 och 1 minut före
-# första avdelningens start. Startar varje timme och körs en i taget, så att försenade eller
-# bortfallna cron-körningar inte gör att vi missar tidpunkter. Dubbletter tas bort vid analys.
+# första avdelningens start.
+#
+# GitHubs schema (cron) är opålitligt för det här repot, så jobbet startar sig självt:
+# varje körning pågår i cirka 5 timmar och startar sedan nästa körning med workflow_dispatch.
+# (workflow_dispatch med den inbyggda nyckeln är ett undantag som GitHub tillåter.)
+# Cron finns kvar som reservstart. Startar du jobbet för hand börjar kedjan om; bara en
+# körning pågår åt gången (concurrency).
 on:
   schedule:
-    # GitHub försenar eller hoppar över schemalagda körningar. Därför startar vi varje timme
-    # (bara en körning åt gången, se concurrency) i stället för att lita på tre fasta pass.
     - cron: '8 * * * *'
   workflow_dispatch:
     inputs:
       hours:
         description: 'Max antal timmar att köra'
         required: false
-        default: '5.2'
+        default: '5.0'
 
-# Bara en körning åt gången. En väntande körning startar när den pågående är klar.
 concurrency:
   group: vpool-monitor
   cancel-in-progress: false
@@ -25,12 +27,13 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    timeout-minutes: 330
+      actions: write
+    timeout-minutes: 345
+
     steps:
       - uses: actions/checkout@v5
 
-      - name: Set up Python
-        uses: actions/setup-python@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
@@ -38,8 +41,10 @@ jobs:
         run: pip install requests
 
       - name: Run V-pool monitor
+        timeout-minutes: 335
         env:
           VPOOL_OFFSETS: '30,15,5,1'
+          VPOOL_KEEP_ALIVE: '1'
           VPOOL_DURATION_HOURS: ${{ github.event.inputs.hours || '5.0' }}
         run: |
           export PYTHONPATH=.
@@ -82,3 +87,10 @@ jobs:
           echo "--- Final monitor log ---"
           tail -n 30 vpool.log
           push_data
+
+      # Startar nästa körning i kedjan, även om steget ovan misslyckades.
+      - name: Start next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run vpool_collector.yml --ref master -f hours=5.0
