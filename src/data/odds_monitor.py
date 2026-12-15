@@ -79,8 +79,8 @@ class OddsMonitor:
                     
         return events_to_track
 
-    def run(self, max_duration_hours=None):
-        self.logger.info(f"🎬 Startar Odds Monitor (Mode: Daemon, Max duration: {max_duration_hours if max_duration_hours else 'Infinite'})")
+    def run(self, max_duration_hours=None, keep_alive=False):
+        self.logger.info(f"🎬 Startar Odds Monitor (Mode: Daemon, Max duration: {max_duration_hours if max_duration_hours else 'Infinite'}, keep_alive={keep_alive})")
         start_time_monitor = self.get_swedish_now()
         
         while True:
@@ -128,6 +128,11 @@ class OddsMonitor:
                 
                 # Om inga kommande spel finns kvar alls för dagen
                 if active_games == 0:
+                    if keep_alive:
+                        # Kedjekörning: vänta på nästa lopp (t.ex. nästa dag) i stället för att avsluta.
+                        self.logger.info("💤 Inga aktiva lopp just nu. Väntar (keep-alive).")
+                        time.sleep(300)
+                        continue
                     self.logger.info("🏁 Inga fler aktiva lopp hittades i kalendern. Avslutar för att spara resurser.")
                     break
 
@@ -145,4 +150,4 @@ if __name__ == "__main__":
     monitor = OddsMonitor()
     # Vi kör i daemon-läge som standard nu för molnet
     duration = float(os.getenv("MONITOR_DURATION_HOURS", 6))
-    monitor.run(max_duration_hours=duration)
+    monitor.run(max_duration_hours=duration, keep_alive=os.getenv("ODDS_KEEP_ALIVE", "0") == "1")
