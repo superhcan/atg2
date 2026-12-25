@@ -1,0 +1,1652 @@
+{
+  "@type": ".Game",
+  "id": "tvilling_2026-12-24_54_7",
+  "status": "results",
+  "pools": {
+    "tvilling": {
+      "@type": ".TvillingPool",
+      "id": "tvilling_2026-12-24_54_7",
+      "status": "results",
+      "timestamp": "2026-12-24 13:26:00",
+      "turnover": 14161200,
+      "betType": "tvilling",
+      "comboOdds": [
+        [],
+        [
+          759
+        ],
+        [
+          2227,
+          2336
+        ],
+        [
+          2465,
+          1733,
+          3492
+        ],
+        [
+          996,
+          716,
+          2225,
+          1794
+        ],
+        [
+          1471,
+          1006,
+          2660,
+          2182,
+          960
+        ],
+        [
+          9247,
+          9548,
+          9173,
+          12476,
+          8068,
+          9066
+        ],
+        [
+          4330,
+          3320,
+          6202,
+          7612,
+          3452,
+          3972,
+          11801
+        ]
+      ]
+    }
+  },
+  "races": [
+    {
+      "id": "2026-12-24_54_7",
+      "date": "2026-12-24",
+      "number": 7,
+      "distance": 2060,
+      "startMethod": "auto",
+      "startTime": "2026-12-24T13:03:00",
+      "scheduledStartTime": "2026-12-24T12:58:00",
+      "prize": "15000-7500-3750-2250-1500 DKK",
+      "terms": [
+        "3-14-\u00e5riga h\u00f6gst 550.000 DKK."
+      ],
+      "sport": "trot",
+      "track": {
+        "id": 54,
+        "name": "Skive",
+        "countryCode": "DK",
+        "sportSystemCode": "SE"
+      },
+      "result": {},
+      "status": "results",
+      "mediaId": "2782685253172",
+      "pools": {
+        "vinnare": {
+          "@type": ".VinnarePool",
+          "id": "vinnare_2026-12-24_54_7",
+          "status": "results",
+          "timestamp": "2026-12-24 13:26:00",
+          "turnover": 14161200,
+          "result": {
+            "@type": ".VinnarePoolRaceResult",
+            "winners": [
+              {
+                "number": 8,
+                "odds": 1912
+              }
+            ]
+          },
+          "betType": "vinnare"
+        },
+        "plats": {
+          "@type": ".PlatsPool",
+          "id": "plats_2026-12-24_54_7",
+          "status": "results",
+          "timestamp": "2026-12-24 13:26:00",
+          "turnover": 14161200,
+          "result": {
+            "@type": ".PlatsPoolRaceResult",
+            "winners": {
+              "first": [
+                {
+                  "number": 8,
+                  "odds": 331
+                }
+              ],
+              "second": [
+                {
+                  "number": 1,
+                  "odds": 173
+                }
+              ],
+              "third": [
+                {
+                  "number": 2,
+                  "odds": 148
+                }
+              ]
+            }
+          },
+          "betType": "plats"
+        },
+        "tvilling": {
+          "@type": ".TvillingPool",
+          "id": "tvilling_2026-12-24_54_7",
+          "status": "results",
+          "timestamp": "2026-12-24 13:26:00",
+          "turnover": 14161200,
+          "result": {
+            "@type": ".TvillingPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  1,
+                  8
+                ],
+                "odds": 4330
+              }
+            ]
+          },
+          "betType": "tvilling"
+        },
+        "komb": {
+          "@type": ".KombPool",
+          "id": "komb_2026-12-24_54_7",
+          "status": "results",
+          "timestamp": "2026-12-24 13:26:00",
+          "turnover": 14161200,
+          "result": {
+            "@type": ".KombPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  8,
+                  1
+                ],
+                "odds": 15426
+              }
+            ]
+          },
+          "betType": "komb"
+        },
+        "trio": {
+          "@type": ".TrioPool",
+          "id": "trio_2026-12-24_54_7",
+          "status": "results",
+          "timestamp": "2026-12-24 13:26:00",
+          "turnover": 14161200,
+          "result": {
+            "@type": ".TrioPoolRaceResult",
+            "winners": [
+              {
+                "combination": [
+                  8,
+                  1,
+                  2
+                ],
+                "odds": 73402
+              }
+            ]
+          },
+          "betType": "trio"
+        }
+      },
+      "starts": [
+        {
+          "id": "2026-12-24_54_7_1",
+          "number": 1,
+          "postPosition": 1,
+          "distance": 2060,
+          "horse": {
+            "name": "Flo Jo",
+            "nationality": "NO",
+            "age": 3,
+            "sex": "mare",
+            "record": {
+              "code": "aM",
+              "startMethod": "auto",
+              "distance": "medium",
+              "time": {
+                "minutes": 1,
+                "seconds": 16,
+                "tenths": 7
+              }
+            },
+            "trainer": {
+              "firstName": "Morten",
+              "lastName": "Juul",
+              "shortName": "Juu Mo",
+              "license": "Ok\u00e4nd"
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": false,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              }
+            },
+            "money": 16073,
+            "color": "brun",
+            "owner": {
+              "name": "Martin Hove"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 5,
+                  "earnings": 1607300,
+                  "placement": {
+                    "3": 1,
+                    "2": 1,
+                    "1": 0
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 16,
+                        "tenths": 7
+                      }
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 5,
+                "earnings": 1607300,
+                "placement": {
+                  "3": 1,
+                  "2": 1,
+                  "1": 0
+                },
+                "records": [],
+                "winPercentage": 0,
+                "placePercentage": 4000,
+                "earningsPerStart": 321460,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 551
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Bold Eagle"
+              },
+              "mother": {
+                "name": "Star di Poggio"
+              },
+              "grandfather": {
+                "name": "Conway Hall"
+              }
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Birger",
+            "lastName": "J\u00f8rgensen",
+            "shortName": "J\u00f8r Bi",
+            "license": "Ok\u00e4nd",
+            "silks": "Sort/guld/logo",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 835,
+                  "earnings": 685639100,
+                  "placement": {
+                    "3": 91,
+                    "2": 133,
+                    "1": 144
+                  },
+                  "winPercentage": 1724
+                },
+                "2026": {
+                  "starts": 730,
+                  "earnings": 922187200,
+                  "placement": {
+                    "3": 86,
+                    "2": 102,
+                    "1": 149
+                  },
+                  "winPercentage": 2041
+                }
+              }
+            }
+          },
+          "result": {
+            "place": 2,
+            "finalOdds": 4.46,
+            "startNumber": 1
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 446
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 173,
+              "maxOdds": 173,
+              "odds": 173
+            }
+          }
+        },
+        {
+          "id": "2026-12-24_54_7_2",
+          "number": 2,
+          "postPosition": 2,
+          "distance": 2060,
+          "horse": {
+            "name": "Moulin Rouge Cash",
+            "nationality": "DK",
+            "age": 3,
+            "sex": "gelding",
+            "record": {
+              "code": "aM",
+              "startMethod": "auto",
+              "distance": "medium",
+              "time": {
+                "minutes": 1,
+                "seconds": 16,
+                "tenths": 8
+              }
+            },
+            "trainer": {
+              "firstName": "Knud",
+              "lastName": "M\u00f8nster",
+              "shortName": "M\u00f8n Kn",
+              "license": "Ok\u00e4nd"
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": false,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              }
+            },
+            "money": 18995,
+            "color": "brun",
+            "owner": {
+              "name": "Stald Aarhus"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 8,
+                  "earnings": 1899500,
+                  "placement": {
+                    "3": 1,
+                    "2": 0,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 16,
+                        "tenths": 8
+                      }
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 19,
+                        "tenths": 7
+                      }
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 8,
+                "earnings": 1899500,
+                "placement": {
+                  "3": 1,
+                  "2": 0,
+                  "1": 1
+                },
+                "records": [],
+                "winPercentage": 1250,
+                "placePercentage": 2500,
+                "earningsPerStart": 237437,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 574
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Italiano Vero"
+              },
+              "mother": {
+                "name": "Tiramisu"
+              },
+              "grandfather": {
+                "name": "The Liquidator"
+              }
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Knud",
+            "lastName": "M\u00f8nster",
+            "shortName": "M\u00f8n Kn",
+            "license": "Ok\u00e4nd",
+            "silks": "Hvid/reklame",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 285,
+                  "earnings": 229985500,
+                  "placement": {
+                    "3": 27,
+                    "2": 34,
+                    "1": 25
+                  },
+                  "winPercentage": 877
+                },
+                "2026": {
+                  "starts": 278,
+                  "earnings": 145787500,
+                  "placement": {
+                    "3": 35,
+                    "2": 30,
+                    "1": 19
+                  },
+                  "winPercentage": 683
+                }
+              }
+            }
+          },
+          "result": {
+            "place": 3,
+            "finalOdds": 3.03,
+            "startNumber": 2
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 303
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 148,
+              "maxOdds": 148,
+              "odds": 148
+            }
+          }
+        },
+        {
+          "id": "2026-12-24_54_7_3",
+          "number": 3,
+          "postPosition": 3,
+          "distance": 2060,
+          "horse": {
+            "name": "Niiko Lane",
+            "age": 3,
+            "sex": "gelding",
+            "record": {
+              "code": "aM",
+              "startMethod": "auto",
+              "distance": "medium",
+              "time": {
+                "minutes": 1,
+                "seconds": 16,
+                "tenths": 4
+              }
+            },
+            "trainer": {
+              "firstName": "Morten",
+              "lastName": "Friis",
+              "shortName": "Fri Mo",
+              "license": "Ok\u00e4nd"
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": false,
+                "changed": true
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": false,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              }
+            },
+            "money": 22648,
+            "color": "brun",
+            "owner": {
+              "name": "Stald Mingus"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 10,
+                  "earnings": 2264800,
+                  "placement": {
+                    "3": 1,
+                    "2": 1,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 16,
+                        "tenths": 4
+                      }
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 18,
+                        "tenths": 9
+                      }
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 10,
+                "earnings": 2264800,
+                "placement": {
+                  "3": 1,
+                  "2": 1,
+                  "1": 1
+                },
+                "records": [],
+                "winPercentage": 1000,
+                "placePercentage": 3000,
+                "earningsPerStart": 226480,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1608
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "International Moni"
+              },
+              "mother": {
+                "name": "Tango Brodda"
+              },
+              "grandfather": {
+                "name": "Muscle Hill"
+              }
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Patrick",
+            "lastName": "Larsen",
+            "shortName": "Pa Lar",
+            "license": "Ok\u00e4nd",
+            "silks": "Bl\u00e5/gr\u00e5/logo",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 15,
+                  "earnings": 38951600,
+                  "placement": {
+                    "3": 2,
+                    "2": 3,
+                    "1": 3
+                  },
+                  "winPercentage": 2000
+                },
+                "2026": {
+                  "starts": 288,
+                  "earnings": 286095900,
+                  "placement": {
+                    "3": 33,
+                    "2": 29,
+                    "1": 46
+                  },
+                  "winPercentage": 1597
+                }
+              }
+            }
+          },
+          "result": {
+            "finalOdds": 10.31,
+            "startNumber": 3
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1031
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 257,
+              "maxOdds": 257
+            }
+          }
+        },
+        {
+          "id": "2026-12-24_54_7_4",
+          "number": 4,
+          "postPosition": 4,
+          "distance": 2060,
+          "horse": {
+            "name": "Master K",
+            "nationality": "DK",
+            "age": 3,
+            "sex": "gelding",
+            "record": {
+              "code": "aM",
+              "startMethod": "auto",
+              "distance": "medium",
+              "time": {
+                "minutes": 1,
+                "seconds": 17,
+                "tenths": 6
+              }
+            },
+            "trainer": {
+              "firstName": "Morten",
+              "lastName": "Friis",
+              "shortName": "Fri Mo",
+              "license": "Ok\u00e4nd"
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": false,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              }
+            },
+            "money": 26301,
+            "color": "brun",
+            "owner": {
+              "name": "Svenn Gregersen"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 8,
+                  "earnings": 2630100,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 17,
+                        "tenths": 6
+                      }
+                    },
+                    {
+                      "code": "K",
+                      "startMethod": "volte",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 19,
+                        "tenths": 9
+                      }
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 8,
+                "earnings": 2630100,
+                "placement": {
+                  "3": 0,
+                  "2": 0,
+                  "1": 1
+                },
+                "records": [],
+                "winPercentage": 1250,
+                "placePercentage": 1250,
+                "earningsPerStart": 328762,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 2201
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "International Moni"
+              },
+              "mother": {
+                "name": "Diva K"
+              },
+              "grandfather": {
+                "name": "Great Challenger"
+              }
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Morten",
+            "lastName": "Friis",
+            "shortName": "Fri Mo",
+            "license": "Ok\u00e4nd",
+            "silks": "Sort/bl\u00e5/gr\u00f8n/logo",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 350,
+                  "earnings": 171751600,
+                  "placement": {
+                    "3": 61,
+                    "2": 40,
+                    "1": 24
+                  },
+                  "winPercentage": 685
+                },
+                "2026": {
+                  "starts": 322,
+                  "earnings": 162814200,
+                  "placement": {
+                    "3": 34,
+                    "2": 42,
+                    "1": 38
+                  },
+                  "winPercentage": 1180
+                }
+              }
+            }
+          },
+          "result": {
+            "finalOdds": 8.42,
+            "startNumber": 4
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 842
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 233,
+              "maxOdds": 233
+            }
+          }
+        },
+        {
+          "id": "2026-12-24_54_7_5",
+          "number": 5,
+          "postPosition": 5,
+          "distance": 2060,
+          "horse": {
+            "name": "Malou Winner",
+            "nationality": "DK",
+            "age": 3,
+            "sex": "mare",
+            "record": {
+              "code": "aM",
+              "startMethod": "auto",
+              "distance": "medium",
+              "time": {
+                "minutes": 1,
+                "seconds": 17,
+                "tenths": 8
+              }
+            },
+            "trainer": {
+              "firstName": "Jan",
+              "lastName": "Dahlgaard",
+              "shortName": "Dah Ja",
+              "license": "Ok\u00e4nd"
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true
+              },
+              "back": {
+                "hasShoe": true
+              }
+            },
+            "sulky": {
+              "reported": false,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              }
+            },
+            "money": 28493,
+            "color": "brun",
+            "owner": {
+              "name": "Congee ApS"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 6,
+                  "earnings": 2849300,
+                  "placement": {
+                    "3": 1,
+                    "2": 3,
+                    "1": 0
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 17,
+                        "tenths": 8
+                      }
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 18,
+                        "tenths": 3
+                      }
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 6,
+                "earnings": 2849300,
+                "placement": {
+                  "3": 1,
+                  "2": 3,
+                  "1": 0
+                },
+                "records": [],
+                "winPercentage": 0,
+                "placePercentage": 6666,
+                "earningsPerStart": 474883,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 670
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Ghazi B R"
+              },
+              "mother": {
+                "name": "Gowinner"
+              },
+              "grandfather": {
+                "name": "Love You"
+              }
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Jan",
+            "lastName": "Dahlgaard",
+            "shortName": "Dah Ja",
+            "license": "Ok\u00e4nd",
+            "silks": "Gr\u00f8n/sort/hvid",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 176,
+                  "earnings": 283765000,
+                  "placement": {
+                    "3": 21,
+                    "2": 19,
+                    "1": 28
+                  },
+                  "winPercentage": 1590
+                },
+                "2026": {
+                  "starts": 178,
+                  "earnings": 216498600,
+                  "placement": {
+                    "3": 25,
+                    "2": 21,
+                    "1": 32
+                  },
+                  "winPercentage": 1797
+                }
+              }
+            }
+          },
+          "result": {
+            "finalOdds": 4.44,
+            "startNumber": 5
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 444
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 143,
+              "maxOdds": 143
+            }
+          },
+          "videos": [
+            {
+              "mediaId": "2782648901232",
+              "timestamp": "2026-12-24T11:54:26"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24_54_7_6",
+          "number": 6,
+          "postPosition": 6,
+          "distance": 2060,
+          "horse": {
+            "name": "Lady Mistral",
+            "age": 3,
+            "sex": "mare",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 16,
+                "tenths": 0
+              }
+            },
+            "trainer": {
+              "firstName": "Christian",
+              "lastName": "Lindhardt",
+              "shortName": "Lin Ch",
+              "license": "Ok\u00e4nd"
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": false,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": true
+              }
+            },
+            "sulky": {
+              "reported": false,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              }
+            },
+            "money": 32511,
+            "color": "svartbrun",
+            "owner": {
+              "name": "Stald Lady Mistral"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 0,
+                  "earnings": 0,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": []
+                },
+                "2026": {
+                  "starts": 8,
+                  "earnings": 3251100,
+                  "placement": {
+                    "3": 1,
+                    "2": 2,
+                    "1": 1
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 16,
+                        "tenths": 0
+                      }
+                    },
+                    {
+                      "code": "K",
+                      "startMethod": "volte",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 19,
+                        "tenths": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 8,
+                "earnings": 3251100,
+                "placement": {
+                  "3": 1,
+                  "2": 2,
+                  "1": 1
+                },
+                "records": [],
+                "winPercentage": 1250,
+                "placePercentage": 5000,
+                "earningsPerStart": 406387,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 946
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Father Patrick"
+              },
+              "mother": {
+                "name": "Thai Sarahya"
+              },
+              "grandfather": {
+                "name": "Broadway Hall"
+              }
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Kasper",
+            "lastName": "Foget",
+            "shortName": "Ka Fog",
+            "license": "Ok\u00e4nd",
+            "silks": "Sort/gr\u00e5/gr\u00f8n",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 272,
+                  "earnings": 152483500,
+                  "placement": {
+                    "3": 30,
+                    "2": 24,
+                    "1": 23
+                  },
+                  "winPercentage": 845
+                },
+                "2026": {
+                  "starts": 361,
+                  "earnings": 179778700,
+                  "placement": {
+                    "3": 45,
+                    "2": 34,
+                    "1": 49
+                  },
+                  "winPercentage": 1357
+                }
+              }
+            }
+          },
+          "result": {
+            "finalOdds": 5.47,
+            "startNumber": 6
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 547
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 180,
+              "maxOdds": 180
+            }
+          }
+        },
+        {
+          "id": "2026-12-24_54_7_7",
+          "number": 7,
+          "postPosition": 7,
+          "distance": 2060,
+          "horse": {
+            "name": "Irony Dilli",
+            "nationality": "DK",
+            "age": 6,
+            "sex": "mare",
+            "record": {
+              "code": "aK",
+              "startMethod": "auto",
+              "distance": "short",
+              "time": {
+                "minutes": 1,
+                "seconds": 16,
+                "tenths": 4
+              }
+            },
+            "trainer": {
+              "firstName": "Lasse",
+              "lastName": "Christensen",
+              "shortName": "Chr La",
+              "license": "Ok\u00e4nd"
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": false,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": false,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              }
+            },
+            "money": 34922,
+            "color": "m\u00f6rkbrun",
+            "owner": {
+              "name": "Stald F\u00e6lledg\u00e5rden"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 3,
+                  "earnings": 862100,
+                  "placement": {
+                    "3": 1,
+                    "2": 1,
+                    "1": 0
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 17,
+                        "tenths": 7
+                      }
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 18,
+                        "tenths": 4
+                      }
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 13,
+                  "earnings": 1461200,
+                  "placement": {
+                    "3": 1,
+                    "2": 1,
+                    "1": 0
+                  },
+                  "records": [
+                    {
+                      "code": "aK",
+                      "startMethod": "auto",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 16,
+                        "tenths": 4
+                      }
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 20,
+                        "tenths": 4
+                      }
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 19,
+                "earnings": 3492200,
+                "placement": {
+                  "3": 2,
+                  "2": 2,
+                  "1": 1
+                },
+                "records": [],
+                "winPercentage": 526,
+                "placePercentage": 2631,
+                "earningsPerStart": 183800,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 2305
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "Broad Bahn"
+              },
+              "mother": {
+                "name": "Trevi Dilli"
+              },
+              "grandfather": {
+                "name": "Andover Hall"
+              }
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Lasse",
+            "lastName": "Christensen",
+            "shortName": "La Chr",
+            "license": "Ok\u00e4nd",
+            "silks": "Sort/bl\u00e5/hvid/logo",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 22,
+                  "earnings": 321400,
+                  "placement": {
+                    "3": 0,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "winPercentage": 0
+                },
+                "2026": {
+                  "starts": 19,
+                  "earnings": 1234700,
+                  "placement": {
+                    "3": 1,
+                    "2": 0,
+                    "1": 1
+                  },
+                  "winPercentage": 526
+                }
+              }
+            }
+          },
+          "result": {
+            "finalOdds": 47.04,
+            "startNumber": 7
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 4704
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 755,
+              "maxOdds": 755
+            }
+          }
+        },
+        {
+          "id": "2026-12-24_54_7_8",
+          "number": 8,
+          "postPosition": 8,
+          "distance": 2060,
+          "horse": {
+            "name": "Igen Vibe",
+            "nationality": "DK",
+            "age": 6,
+            "sex": "mare",
+            "record": {
+              "code": "aM",
+              "startMethod": "auto",
+              "distance": "medium",
+              "time": {
+                "minutes": 1,
+                "seconds": 16,
+                "tenths": 5
+              }
+            },
+            "trainer": {
+              "firstName": "Bitten",
+              "lastName": "Jensen",
+              "shortName": "Jen Bi",
+              "license": "Ok\u00e4nd"
+            },
+            "shoes": {
+              "reported": true,
+              "front": {
+                "hasShoe": true,
+                "changed": false
+              },
+              "back": {
+                "hasShoe": true,
+                "changed": false
+              }
+            },
+            "sulky": {
+              "reported": false,
+              "type": {
+                "code": "VA",
+                "text": "Vanlig",
+                "engText": "Standard",
+                "changed": false
+              }
+            },
+            "money": 40183,
+            "color": "brun",
+            "owner": {
+              "name": "Stald Vibe, P.Lassen och B.Jensen"
+            },
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 4,
+                  "earnings": 555200,
+                  "placement": {
+                    "3": 2,
+                    "2": 0,
+                    "1": 0
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 20,
+                        "tenths": 3
+                      }
+                    },
+                    {
+                      "code": "K",
+                      "startMethod": "volte",
+                      "distance": "short",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 19,
+                        "tenths": 6
+                      }
+                    }
+                  ]
+                },
+                "2026": {
+                  "starts": 14,
+                  "earnings": 3463000,
+                  "placement": {
+                    "3": 4,
+                    "2": 2,
+                    "1": 0
+                  },
+                  "records": [
+                    {
+                      "code": "aM",
+                      "startMethod": "auto",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 16,
+                        "tenths": 5
+                      }
+                    },
+                    {
+                      "code": "M",
+                      "startMethod": "volte",
+                      "distance": "medium",
+                      "time": {
+                        "minutes": 1,
+                        "seconds": 17,
+                        "tenths": 4
+                      }
+                    }
+                  ]
+                }
+              },
+              "life": {
+                "starts": 18,
+                "earnings": 4018300,
+                "placement": {
+                  "3": 6,
+                  "2": 2,
+                  "1": 0
+                },
+                "records": [],
+                "winPercentage": 0,
+                "placePercentage": 4444,
+                "earningsPerStart": 223238,
+                "startPoints": 0
+              },
+              "lastFiveStarts": {
+                "averageOdds": 1892
+              }
+            },
+            "pedigree": {
+              "father": {
+                "name": "O'grady"
+              },
+              "mother": {
+                "name": "Vanessa Hastrup"
+              },
+              "grandfather": {
+                "name": "Beaumont Hanover"
+              }
+            },
+            "foreignOwned": true
+          },
+          "driver": {
+            "id": 0,
+            "firstName": "Pernille Munch",
+            "lastName": "Lassen",
+            "shortName": "PM Las",
+            "license": "Ok\u00e4nd",
+            "silks": "Sort/r\u00f8d/logo",
+            "statistics": {
+              "years": {
+                "2025": {
+                  "starts": 86,
+                  "earnings": 17717000,
+                  "placement": {
+                    "3": 12,
+                    "2": 9,
+                    "1": 9
+                  },
+                  "winPercentage": 1046
+                },
+                "2026": {
+                  "starts": 52,
+                  "earnings": 13530700,
+                  "placement": {
+                    "3": 11,
+                    "2": 8,
+                    "1": 3
+                  },
+                  "winPercentage": 576
+                }
+              }
+            },
+            "level": "amateur"
+          },
+          "result": {
+            "place": 1,
+            "kmTime": {
+              "minutes": 1,
+              "seconds": 18,
+              "tenths": 0
+            },
+            "finalOdds": 19.12,
+            "startNumber": 8
+          },
+          "pools": {
+            "vinnare": {
+              "@type": ".VinnareStartPool",
+              "odds": 1912,
+              "finalOdds": 1912
+            },
+            "plats": {
+              "@type": ".PlatsStartPool",
+              "minOdds": 331,
+              "maxOdds": 331,
+              "odds": 331
+            }
+          }
+        }
+      ],
+      "mergedPools": [
+        {
+          "name": "A",
+          "betTypes": [
+            "vinnare",
+            "plats",
+            "komb",
+            "tvilling",
+            "trio"
+          ]
+        }
+      ]
+    }
+  ],
+  "currentVersion": 1798219127200,
+  "newBettingSystem": true,
+  "type": "tvilling"
+}
